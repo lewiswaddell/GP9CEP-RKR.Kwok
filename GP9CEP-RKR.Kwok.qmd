@@ -45,9 +45,17 @@ The project is designed to achieve the following objectives:
 
 3.  Develop an evidence-based Facebook marketing strategy designed to support reservation growth at The Restaurant at Kellogg Ranch.
 
-4.  Recommend website content and navigation improvements that make dining information and the reservation process easier for prospective RKR guests to access.
+4.  Help prospective guests move from considering RKR to planning a visit by improving access to the menu, hours, and reservation interface.
 
 5.  Strengthen RKR's Instagram strategy to improve audience engagement
+
+### Customer Journey
+
+| RKR business goal | Journey stage | Analytics objectives |
+|---|---|---|
+| Attract more guests | Awareness and interest | AO3 and AO5 examine which Facebook and Instagram content earns engagement. |
+| Support reservations | Consideration and booking | AO1 measures newsletter clicks to the website. AO4 tests whether visitors can find the menu and hours and reach the OpenTable reservation interface. |
+| Encourage repeat visits | Dining experience and return | AO2 examines which aspects of the dining experience relate to satisfaction and intention to return. |
 
 ## Analytics Objectives
 
@@ -109,17 +117,17 @@ AO3 will help achieve PO3 by showing which types of Facebook content and messagi
 
 ### AO4. Website Content, Navigation, and Usability (Georgia Monjarrez)
 
-- **PO4:** Recommend website content and navigation improvements that make dining information and the reservation process easier for prospective RKR guests to access.
+- **PO4:** Help prospective guests move from considering RKR to planning a visit by improving access to the menu, hours, and reservation interface.
 - **AO4:** Measure unassisted task-completion rates, median successful completion time, and five-point ease-of-use ratings for locating RKR’s menu, identifying operating hours, and reaching the reservation interface. Evaluate each task against a proposed 80% unassisted completion benchmark.
-  - **Data Source:** Primary observations from task-based tests of the current RKR website and brief post-task survey responses from prospective guests during the project’s data-collection period.
+  - **Data sources:** Moderated website tasks and post-task ratings from prospective guests. Access to RKR’s GA4 property is pending. Secondary sources and access requirements are documented in Chapter 3.
 
 #### How to address AO4
 
-Participants will complete three tasks from the RKR homepage: find the relevant menu, identify posted hours for a specified service period, and reach the interface for starting a reservation. The team will record success without assistance, time in seconds, and an ease rating from 1 (very difficult) to 5 (very easy). Device type, prior familiarity, and recurring navigation difficulties will be documented. Analysis will report completion counts and percentages, median times among successful unassisted attempts, and ease-rating distributions separately for each task. The 80% target is a proposed project benchmark rather than a published usability standard.
+Prospective guests will start each task on the RKR homepage. The team will recruit first-time website users who are unfamiliar with RKR and include smartphone sessions. Chapter 3 specifies the recruitment targets, test procedure, and analysis.
 
 #### How AO4 will help achieve PO4
 
-The results will identify which dining-information and reservation tasks create difficulty and explain the observed barriers. Recommendations will connect each proposed content or navigation change to participant evidence, such as unclear labels, hard-to-find hours, or an inconspicuous reservation entry point. This supports PO4 by making the recommendations specific and measurable. Reaching a reservation interface will not be interpreted as a completed reservation or evidence of increased revenue.
+The website is where people who discover RKR through social media or click through from the newsletter can check the menu and hours and start a reservation. AO4 will connect observed barriers to specific changes and measures for retesting. Its reservation task ends at the OpenTable entry point.
 
 ### AO5. Instagram Content and Engagement Analysis (Spencer Conway)
 
@@ -253,8 +261,6 @@ RKR delivers its dining service directly through its campus restaurant in Buildi
 
 The website provides an OpenTable reservation widget, while walk-ins are also welcome. [@therest]. The team’s existing report identifies additional customer outreach through The Collins Concierge newsletter, Facebook, and Instagram. These communication channels can introduce guests to RKR and direct them toward dining information or the reservation process.
 
-This channel structure explains the relationship among the project’s AOs. AO1 examines newsletter clicks and attributed reservations; AO3 examines Facebook engagement and its association with OpenTable activity; AO5 compares Instagram engagement across formats. AO4 examines whether visitors can find the menu, identify hours, and reach the reservation interface. These are distinct stages of the customer journey. Reaching the reservation interface does not confirm a booking, and reservation records alone do not capture walk-in visits.
-
 ### Current Integrated Marketing Communications
 
 RKR’s website emphasizes seasonal food, campus sourcing, hospitality education, welcoming service, and scenic views. It includes guest testimonials and directs visitors to [RKR’s Instagram account](https://www.instagram.com/rkr_cpp/) for team updates, seasonal menu changes, and special events. [@therest]. The sourcing page reinforces the campus connection, while the “Our Story” page presents the restaurant’s educational origins and lists awards and recognitions. [@rkr_sourcing; @rkr_story].
@@ -305,19 +311,13 @@ We have not confirmed whether RKR uses display ads, such as banner ads on other 
 
 ### Other Digital Marketing Channels & Tactics (Georgia Monjarrez)
 
-Beyond the website, newsletter, and social media channels discussed in Section 2.3.2, this section considers RKR's use of conversion rate optimization, mobile applications, affiliate marketing, and influencer campaigns. The project team has not yet confirmed formal programs in these areas. The discussion therefore distinguishes proposed project activities from established restaurant practices.
-
 #### Conversion Rate Optimization (CRO)
 
-For this project, conversion rate optimization focuses on helping interested customers complete a desired action. Relevant actions include clicking the newsletter's “Reserve a Table” button and accessing the reservation process through RKR's website, which provides an OpenTable reservation option [@therest]. Completed reservations represent a separate outcome that requires additional tracking.
-
-As described in the team's analytics objectives, AO1 will test whether changes to newsletter visuals and reservation-button placement increase clicks. AO4 will evaluate how easily website users find the menu, locate operating hours, and reach the reservation process. These planned analyses could identify barriers between customer interest and action. However, the team has not confirmed whether RKR currently conducts regular conversion testing or maintains an ongoing CRO program.
+AO1 tracks clicks on the newsletter’s “Reserve a Table” button. AO4 tests whether visitors can find dining information and reach OpenTable on the RKR website [@therest]. Completed reservations require separate booking data.
 
 #### Mobile Application
 
-The team has not identified a dedicated RKR mobile application in the materials reviewed for this report. The restaurant's website and OpenTable reservation access provide existing digital pathways for customers to obtain information and plan a visit [@therest]. These pathways should be distinguished from a restaurant-owned application.
-
-For this project, evaluating the website experience on mobile devices could help determine whether customers can easily access essential dining information and reservation options. Any assessment should document the devices used and the navigation issues observed before drawing conclusions about mobile usability.
+RKR provides dining information and OpenTable access through its website [@therest]. AO4 includes smartphone sessions to assess the mobile website.
 
 #### Affiliate Marketing
 
@@ -777,39 +777,20 @@ To complete AO3, I plan to organize RKR’s Facebook posts into different conten
 
 #### Existence of Well-established Models
 
-Website usability is relevant to RKR because prospective guests need practical information before deciding whether and when to visit. This objective examines three specific activities: finding the menu, identifying operating hours, and reaching the reservation process. The literature provides complementary perspectives on technology acceptance, information quality, and usability measurement. Together, these perspectives explain why the study should assess both what visitors can accomplish and how they evaluate the experience. The following applications to RKR are proposed research choices rather than findings about its current website.
-
-**Perceived ease of use and usefulness.** Davis’s technology acceptance research distinguishes perceived usefulness from perceived ease of use and develops measures of both constructs. The study reports relationships between these perceptions and system use, with usefulness showing a stronger relationship than ease of use [@davis1989]. This distinction matters because a website can feel simple to navigate while failing to provide information that helps a visitor make a decision. Conversely, useful information may require substantial effort to find. The original research concerns information technology acceptance rather than restaurant reservations, so it provides a theoretical starting point rather than direct evidence about RKR guests.
-
-For this project, perceived ease will be assessed immediately after each task by asking how easy or difficult it was to complete. A separate overall item will ask whether the website provided the information needed to plan a visit. These questions address different judgments: effort and usefulness. For example, locating a menu quickly does not establish whether its contents meet a visitor’s information needs. The proposed brief items adapt the concepts to RKR; they will not be described as the complete validated Davis scales. Pilot feedback should establish whether participants understand the wording and response options.
-
-**Information quality and hospitality decisions.** Jeong and Lambert evaluated an information-quality framework using eight hypothetical lodging websites and 240 conference attendees. Their findings identified perceived usefulness and attitudes as significant indicators of customers’ purchase-related behavior within that study [@jeong2001]. This hospitality application supports examining information as part of a visitor’s decision process, rather than treating a website only as a promotional display. However, simulated hotel websites and conference attendees differ from a student-operated restaurant and its prospective guests. The study therefore motivates local investigation without establishing that the same relationships or effect sizes apply to RKR.
-
-For RKR, the proposed assessment will distinguish finding a page from finding the correct information. A menu task will require participants to identify the relevant menu, and an hours task will require them to state the posted hours for a specified service period. Before testing, the research team will verify the correct answers against the current website and record the testing date. This procedure should help distinguish a navigation problem from unclear or inconsistent content. Participant comments can identify information they expected but could not find; the team should verify those observations before recommending a content change.
-
-**Information systems success.** DeLone and McLean’s updated information systems success model provides a broader framework for evaluating systems and discusses its application to electronic commerce [@delone2003]. Its relevance here is that website success requires an explicit definition of the outcomes being evaluated. AO4 will focus on a limited part of the customer journey: successful access to dining information and the reservation interface. It will not claim to test the entire information systems success model.
-
-This boundary is important for interpreting the proposed results. A participant who reaches the reservation interface has completed the navigation task, even if no suitable table is available. A participant who reports that the website is helpful has expressed a perception, not made a booking. Reservation completion, revenue, and repeat patronage require additional evidence beyond this usability exercise. Consequently, the project objective is to recommend improvements that support access; any later claim that those improvements increase reservations would require implementation and follow-up measurement.
-
-**Usability as performance and perception.** Hornbæk’s review of 180 usability studies emphasizes the need to distinguish and compare objective performance measures with subjective evaluations. It also highlights problems with treating usability too narrowly or using measures without sufficient justification [@hornbaek2006]. This supports collecting several complementary measures for AO4: task success, elapsed time, and perceived ease. These measures should be reported separately because a visitor can succeed slowly, fail quickly, or complete a task while finding the process frustrating.
-
-The proposed study will calculate unassisted completion as the number of participants who finish a task correctly without help divided by the number who attempt it. Median completion time in seconds will summarize successful, unassisted attempts; assisted attempts, unsuccessful attempts, and timeouts will be reported separately. Immediately after every attempted task, participants will rate ease from 1 (very difficult) to 5 (very easy). Navigation observations and a short open-ended question will help explain the quantitative results. These operational definitions make the objective measurable while preserving the distinction between observed behavior and self-reported experience.
+Davis distinguishes perceived ease of use from perceived usefulness [@davis1989]. AO4 measures these separately through a rating after each task and an overall question about whether the website provided the information needed to plan a visit. Hornbæk’s usability review supports measuring both observed performance and perceived ease [@hornbaek2006]. The menu and hours tasks require the correct information, drawing on hospitality research linking information quality and perceived usefulness [@jeong2001] and the distinction between information and system quality [@delone2003].
 
 #### Adequateness of Gathered Information
 
-The selected scholarly sources provide a foundation for choosing constructs and measures, but they cannot establish how well the current RKR website serves its users. They include foundational information-systems research, a usability review, and hospitality website research; their age and differing contexts limit direct transfer to contemporary mobile browsing and RKR’s audience. Existing evidence is therefore adequate for developing the study but insufficient for answering AO4. Primary observations and post-task survey responses are needed from prospective guests, including campus and community participants where feasible. Prior familiarity with RKR and the website should be recorded because experienced users may navigate differently from first-time visitors.
+These studies guide the choice of measures. Testing the current RKR website with prospective guests will provide direct evidence about its navigation and content, especially for first-time visitors on smartphones. Secondary analytics can describe discovery and page activity where coverage and access permit.
 
 #### Need for Additional Analysis
 
-Participants will attempt the three tasks from the same starting page, using neutral instructions that do not reveal where to click. The team will pilot the procedure, set a consistent time limit before main data collection, vary task order across participants, and record device type and prior website familiarity. Timing will stop at success, a request for help, abandonment, or the time limit. The reservation task will end when the participant reaches the interface for beginning a reservation; no purchase or booking is required. For each task, analysis will report the success numerator and denominator, completion percentage, median successful completion time, and distribution of ease ratings, alongside recurring navigation problems. A proposed benchmark of 80% unassisted completion will be applied separately to each task; this is a project planning target, not a threshold established by the cited studies. Missing responses and technical failures will be documented separately from navigation failures.
+1. How often can prospective guests find the current lunch menu, identify posted lunch hours, and reach the OpenTable reservation interface without assistance? Which tasks meet the proposed 80% completion target?
+2. Which content or navigation barriers accompany failures, longer successful attempts, or lower ease ratings?
 
 #### Assessment and Affirmation of Analytics Objectives
 
-AO4 remains appropriate because it connects PO4 to three observable tasks and defined measures. The reviewed frameworks support distinguishing useful information, perceived ease, and observed performance. They do not establish which changes RKR needs; primary testing will supply that evidence. Two descriptive research questions guide the assessment: How successfully can prospective guests locate the menu, identify operating hours, and reach the reservation interface, and does each task meet the proposed 80% unassisted completion target? Which content or navigation difficulties accompany unsuccessful attempts, longer successful completion times, or lower ease ratings?
-
-Recommendations will link each observed problem to a specific proposed change and a corresponding measure for follow-up testing. For example, difficulty locating hours may justify clearer placement or labeling, while trouble reaching the reservation widget may justify a more visible entry point. These are possible recommendations to evaluate rather than conclusions about the current website. A later test using the same task definitions would be needed to assess improvement after implementation.
-
-The objective is primarily descriptive, so this review does not require separate causal hypotheses. Results from a convenience sample will describe the tested participants, with device type and prior familiarity considered during interpretation. The three tasks completed by one participant will not be treated as three independent participants. Successful navigation, perceived usefulness, completed reservations, and revenue remain distinct outcomes. This scope allows AO4 to support the group’s reservation goal while keeping its conclusions proportional to the data collected.
+The proposed study is descriptive. The evidence table in Chapter 3 will link each recurring barrier to an observed task, a recommended change, and a follow-up measure.
 
 ### **AO5. Instagram Content and Engagement Analysis (Spencer Conway)**
 
@@ -875,15 +856,17 @@ This method is appropriate given that no list of RKR guests exists, the collecti
 
 ### Data Collection (Georgia Monjarrez)
 
-Primary data will be collected using a Qualtrics questionnaire. The survey introduction estimates a completion time of approximately 10 to 15 minutes and explains that participation is voluntary, participants may stop at any time, and responses will be anonymous and analyzed together. Respondents must agree to participate and confirm that they are at least 18 years old; a negative response to either question ends the survey. The research team has not yet finalized the survey recruitment and distribution channels or the data collection dates. These details will be confirmed before recruitment begins.
+Primary data will be collected using a Qualtrics questionnaire. The survey introduction estimates a completion time of approximately 10 to 15 minutes and explains that participation is voluntary, participants may stop at any time, and responses will be anonymous and analyzed together. Respondents must agree to participate and confirm that they are at least 18 years old; a negative response to either question ends the survey. Recruitment and collection dates will follow the sampling frame above.
 
 The questionnaire asks about RKR awareness, previous dining experiences, Facebook, Instagram, The Collins Concierge newsletter, website usability, and dining preferences. Branching will limit experience-specific questions to applicable respondents. Respondents who report having dined at RKR will answer questions about visit frequency, visit recency, reservation experience, and their dining experience. People who do not use Instagram will skip the remaining Instagram questions. Newsletter design and previous reservation-button clicks will be assessed only among respondents who report seeing the RKR newsletter section; other newsletter questions follow the exposure-based routing specified in the instrument.
 
 The website component will combine participant ratings with researcher-recorded task performance. Participants will complete three tasks: locate the lunch menu, find the posted lunch operating hours, and reach the page or interface where they could begin making a reservation. Researchers will verify the correct destinations and posted information before testing. No actual reservation will be required.
 
-Sessions will be moderated in person or through screen sharing. Participants will use their own device and begin each task from the RKR homepage. A two-minute limit per task is proposed and will be checked in a pilot session before the main study. The final limit will be applied consistently, and participants will work without assistance.
+AO4 will recruit through the approved channels in the sampling frame. Aim for at least half of completed sessions to be with people who have never used the RKR website and have limited familiarity with the restaurant, and at least half to be on smartphones. These targets may overlap. Screen for familiarity with the restaurant and prior website use separately, record the device used, and report achieved counts and any recruitment shortfall.
 
-Researchers will record whether each task was completed correctly without assistance, elapsed time in seconds, and any navigation difficulties, requests for assistance, or technical problems. An attempt will end when the participant succeeds, gives up, or reaches the time limit. Technical interruptions will be flagged separately from valid unsuccessful attempts.
+Moderate sessions in person or by screen sharing. Participants will use their own device, start each task from the homepage, and receive neutral instructions. Rotate task order across sessions and pilot the proposed two-minute limit before applying a uniform limit.
+
+Researchers will record whether each task was completed correctly without assistance, elapsed time in seconds, and any navigation difficulties, requests for assistance, or technical problems. Timing stops at correct completion, an incorrect final answer, a request for help, abandonment, or the time limit. Technical interruptions will be flagged separately from valid unsuccessful attempts.
 
 Participants will rate task ease immediately after each attempt, including unsuccessful attempts. After the tasks, they will evaluate navigation clarity and website usefulness and may describe difficulties in an open-ended response. Each participant will receive a study code entered in both the questionnaire and the task recording sheet, allowing the responses to be matched without using names. The code will not be linked to participant names. The final questionnaire will be included in the survey instrument appendix.
 
@@ -1056,7 +1039,7 @@ Completion percentages will be compared separately with AO4's proposed 80% proje
 
 Elapsed time in seconds will be summarized using the median and interquartile range among successful, unassisted attempts with valid timing records. Assisted attempts and timeouts will be tabulated separately rather than assigned successful completion times. If no participant succeeds, the successful-time summary will be reported as unavailable. Five-point task-ease ratings will be summarized using category counts, percentages, medians, and interquartile ranges, including ratings following unsuccessful attempts. Navigation clarity and usefulness will be reported separately using the same ordinal summaries. Bar charts will show completion rates and rating distributions; a task summary table will display performance, time, and perceived ease together.
 
-Where subgroup counts permit useful interpretation, task outcomes will also be described by device category and prior website use, showing each group's denominator. These comparisons will be exploratory and descriptive, without causal claims. Open-ended comments and observation notes will be coded into barriers such as unclear labels, difficulty locating hours, menu confusion, and reservation-entry problems. New categories will be added when supported by the responses. Comments may receive multiple codes; theme counts will count each participant once per theme. A second team member will review the coding and resolve disagreements with the initial coder. An evidence table will connect recurring barriers to the affected task and a proposed improvement.
+Where subgroup counts permit useful interpretation, task outcomes will also be described by device category, familiarity with RKR, and prior website use, showing each group's denominator. These comparisons will be exploratory and descriptive, without causal claims. Open-ended comments and observation notes will be coded into barriers such as unclear labels, difficulty locating hours, menu confusion, and reservation-entry problems. New categories will be added when supported by the responses. Comments may receive multiple codes; theme counts will count each participant once per theme. A second team member will review the coding and resolve disagreements with the initial coder. An evidence table will connect recurring barriers to the affected task, supporting observations and measures, a proposed improvement, and the same task measure for retesting.
 
 ##### Justification for the Method
 
@@ -1073,7 +1056,7 @@ The objective is diagnostic and descriptive, so a predictive or causal model is 
 | Elapsed time | Seconds from task start to stopping event; reason recorded separately | Efficiency outcome; successful attempts summarized separately |
 | Task ease | 1 = very difficult through 5 = very easy, after each attempt | Ordinal perception outcome |
 | Navigation clarity; website usefulness | Separate five-category agreement items | Separate ordinal evaluation outcomes |
-| Device; prior website use | Questionnaire or session-record categories | Descriptive grouping variables |
+| Device, familiarity with RKR, and prior website use | Screening responses and observed device | Recruitment targets and descriptive grouping |
 | Attempt status; stopping reason | Success, incorrect answer, help, abandonment, timeout, technical interruption, or not attempted | Define denominators and exclusions |
 | Comments and observation notes | Verbatim feedback and documented barriers | Explain difficulties and support recommendations |
 
@@ -1157,11 +1140,11 @@ Our team will create data visualizations using RStudio or Positron after the sec
 
 The secondary data analysis will follow a structured and reproducible workflow to prepare, organize, and analyze the digital marketing, website performance, and reservation-related data available for The Restaurant at Kellogg Ranch (RKR). These procedures will support the group's analytics objectives while maintaining consistency in data preparation and recognizing the differences between reporting platforms.
 
-The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Instagram Insights, or Sprout Social reports, OpenTable reservation records, and publicly available OpenTable guest-review data. For AO2, the review data cover June through October 2026 and include overall ratings and category ratings for food, service, ambiance, and value. Website performance information from the RKR Website Report in Looker Studio and other accessible analytics sources may also be included where relevant to AO4. Data access, reporting periods, platform definitions, and export availability will be documented before analysis.
+The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Instagram Insights, or Sprout Social reports, OpenTable reservation records, and publicly available OpenTable guest-review data. For AO2, the review data cover June through October 2026 and include overall ratings and category ratings for food, service, ambiance, and value. For AO4, RKR GA4 access is pending. The RKR Looker Studio dashboard is supporting context while access and secondary alternatives are evaluated. Data access, reporting periods, platform definitions, and export availability will be documented before analysis.
 
 Data preparation and analysis will be conducted using the analytical tools adopted by the team, including R in Positron or RStudio where applicable. Available datasets will be imported and examined to identify variable names, data types, reporting dates, missing values, duplicate records, and potential inconsistencies. Original data files will be preserved to allow verification of the cleaning and processing procedures.
 
-Next, each dataset will be organized according to the requirements of its corresponding analytics objective. Newsletter performance data will be grouped by design version and reporting period for AO1. Facebook records will be classified by content and messaging characteristics for AO3, while Instagram posts will be categorized by format, including single-image posts, carousels, and Reels, for AO5. Website performance data will be organized using available traffic, acquisition, and page-level measures for AO4. OpenTable records will be summarized according to the reservation variables and reporting periods available.
+Next, each dataset will be organized according to the requirements of its corresponding analytics objective. Newsletter performance data will be grouped by design version and reporting period for AO1. Facebook records will be classified by content and messaging characteristics for AO3, while Instagram posts will be categorized by format, including single-image posts, carousels, and Reels, for AO5. AO4 will organize any available website measures by source, date range, and verified page path. OpenTable records will be summarized according to the reservation variables and reporting periods available.
 
 The analysis will include descriptive statistics and marketing performance indicators appropriate to each data source. Depending on data availability, these measures may include engagement totals, engagement rates, reservation-button clicks, click-through rates, website activity, and reservation-related outcomes. Calculated metrics will use clearly defined numerators, denominators, and reporting periods to support consistent interpretation.
 
@@ -1341,39 +1324,21 @@ Trend analysis will make it possible to compare Facebook performance with OpenTa
 
 #### AO4. Website Content, Navigation, and Usability (Georgia Monjarrez)
 
-##### Method Used
+##### Secondary Data and Access
 
-AO4 will use descriptive website-performance analysis of the group's existing [RKR Website Report in Google Data Studio](https://datastudio.google.com/u/0/reporting/7ab41ba0-f490-42c5-a3c8-fdce7ea982ed/page/aDu6F), together with a focused review of the website materials relevant to the menu, operating-hours, and reservation tasks. The report contains Overview, Traffic and Acquisition, Content Performance, and Search Performance pages. The first three provide website-traffic and engagement measures; Search Performance provides Google Search measures. The underlying connectors, filters, calculated fields, and metric definitions will be confirmed with the report owner before analysis. Access to a dashboard will not be treated as access to individual visitor records or raw event data.
+| Source | Status and use |
+|---|---|
+| RKR GA4 property | Access is pending. If approved, verify the property, dates, page paths, device coverage, and event definitions. Summarize landing pages and visits to relevant pages. Report reservation-link activity only if the relevant event is available and verified. |
+| [RKR Website Report in Looker Studio](https://datastudio.google.com/u/0/reporting/7ab41ba0-f490-42c5-a3c8-fdce7ea982ed/page/aDu6F) | Use available traffic and search summaries as context. Confirm filters, metric definitions, and export coverage. Direct GA4 access remains pending even when dashboard summaries are available. |
+| CPP Cascade CMS | If access is approved, request page inventory, published URLs, and redirect or update information for the menu, hours, and reservation entry point. Use this for a content and link audit. Confirm separately whether any analytics are available. |
+| Dr. Kwok’s blog | If approved data are available, use relevant website measures as secondary comparison data. Record differences in audience, site purpose, and tracking. Report blog metrics under the blog’s own property. |
+| Dr. Kwok’s YouTube channel | If approved data are available, use traffic sources, views, or engagement as context for discovery and content performance. The channel measures describe video activity. |
 
-The team will select and document a fixed reporting period before extracting results, rather than relying on a moving dashboard default. At initial review, the displayed period was September 17–October 16, 2026; this is an available baseline window, not a confirmed final study period. Exports will retain the reporting dates, extraction date, page/table name, dimensions, and filters. Where export is unavailable, values will be transcribed into a structured table and checked against dated screenshots by a second team member. All available rows will be obtained where possible; a visible top-ten table will not be described as the full dataset. Missing, suppressed, or unavailable values will remain distinct from zero.
+##### Method and Interpretation
 
-The Overview and Traffic and Acquisition pages will describe total users, new users, sessions, views, engagement rate, average engagement time per session, session channel group, source/medium, and landing page, where each measure is available. Daily users and sessions will be plotted over time to identify fluctuations requiring context, such as service dates or promotional activity. The team will check whether chart totals reconcile under the same dates and filters before calculating channel shares or making comparisons. Differences will be documented and referred to the report owner rather than resolved by combining incompatible totals. User counts across pages or channels will not be summed as unique people, because the same user may appear in multiple groups.
+Moderated RKR website tasks provide the direct evidence for AO4. If GA4 access remains pending, continue those tasks and verify current public pages and links. Use any approved secondary sources within the limits above and disclose gaps in RKR traffic, device, or event coverage.
 
-Content Performance will be used to rank relevant page paths by views and describe total users, views per active user, and reported engagement rate. Homepage, menu, contact/visit, document, and error-page records will be reviewed separately. Raw paths will be retained; a separate mapping will group verified variants by purpose without erasing distinctions between working and obsolete URLs. In particular, records titled "File Not Found" at older menu or contact paths will be flagged for current-link verification. Historical dashboard labels alone will not establish that a URL remains broken at the date of review. A high view count can indicate information demand or repeated searching, while a low count can reflect low demand, direct entry elsewhere, or difficulty finding content; the survey and task observations will help interpret these alternatives.
-
-Search Performance will be analyzed separately using clicks, impressions, click-through rate (CTR), average position, query, and page path. Available queries will be coded by menu, hours/visit, reservation, brand-only, or other intent, with ambiguous queries identified and multiple intents allowed. Query groups may overlap, and their counts will not be added as mutually exclusive totals. CTR will equal clicks divided by impressions multiplied by 100 only within a compatible table and reporting scope. Aggregate CTR will use summed clicks and impressions rather than the simple mean of row percentages. Reported aggregate position will be retained rather than recreated by averaging page-level averages. Search clicks will not be added to website sessions, and query totals will not be assumed to match headline totals when reporting limits or privacy exclusions apply. Search measures describe discovery through Google, not task completion after arrival.
-
-A task-by-evidence table will connect dashboard patterns, verified current website content, and the primary-data findings. For example, visits to an obsolete menu path may justify investigating redirects or outdated inbound links, while participant difficulty finding the current menu may support clearer navigation. These are proposed interpretations to evaluate, not completed findings. Year-over-year comparisons will be used only when reporting windows, tracking definitions, and service calendars are sufficiently comparable, with contextual changes documented. No confirmed reservation-click, booking, device, or user-path sequence measure was identified in the reviewed pages. Those analyses will be added only if an appropriate export and definitions become available; page counts alone will not be used to construct a reservation funnel. Anonymous survey participants will not be matched to dashboard visitors.
-
-##### Justification for the Method
-
-The dashboard supplies existing behavioral records that complement the primary study's controlled tasks and reported perceptions. Descriptive tables, trends, and content comparisons fit AO4's diagnostic purpose and can reveal where to investigate information access. The information-systems framework reviewed in Chapter 2 supports considering system and information quality alongside user evaluations [@delone2003]. The proposed analysis applies that perspective without claiming to test the complete model or establish a causal effect on reservations.
-
-Metric interpretation will follow the provider's documentation. [Google Analytics defines engagement rate](https://support.google.com/analytics/answer/12195621?hl=en) as the share of engaged sessions; it is not the percentage of visitors who successfully find the menu or hours. Average engagement time is not the task-completion time measured in the primary study. [Google Search performance measures](https://support.google.com/webmasters/answer/7576553?hl=en) concern search visibility and clicks. Consequently, the proposed 80% unassisted-completion benchmark will apply only to the primary tasks, not to dashboard engagement rate or search CTR. Aggregate observational data cannot identify each visitor's intent, demonstrate satisfaction, or establish completed bookings and revenue. Tracking limitations and website changes will be reported when interpreting the results.
-
-##### Variables
-
-| Variable | Definition or coding | Role in AO4 |
-|------------------------|------------------------|------------------------|
-| Reporting period, extraction date, filters, and report page | Recorded with each export or checked transcription | Ensure comparable and traceable summaries |
-| Total users; new users; sessions; views | Distinct dashboard metrics retained under their original definitions | Describe audience and traffic volume |
-| Engagement rate; average engagement time per session | Dashboard-defined engagement percentage and time measure | Describe engagement; not task success or task time |
-| Landing page; page path; page title | Original values plus verified content-purpose mapping | Identify entry points, relevant content, and possible obsolete URLs |
-| Views per active user | Reported measure retained with its stated denominator | Describe repeat content viewing without substituting total users |
-| Session channel group; source/medium | Original acquisition categories | Context for differences in entry traffic |
-| Search query; search page path | Search terms and associated page records; coded intent | Describe how dining information is discovered |
-| Search clicks, impressions, CTR, and average position | Search metrics retained within the same reporting scope | Evaluate visibility and search entry patterns |
-| Current destination status and task-linked evidence | Dated link/content verification and matching primary-data findings | Support specific recommendations and follow-up tests |
+Record the source, reporting period, extraction date, filters, and export limits. Retain original page paths and verify destinations against the current website. Keep obsolete menu paths distinct from the verified current menu. Summarize search visibility separately from website activity. Use the 80% target for observed task completion. A verified reservation-link event measures a click toward OpenTable, and completed bookings require separate booking data.
 
 #### AO5. Instagram Content and Engagement Analysis (Spencer Conway)
 
