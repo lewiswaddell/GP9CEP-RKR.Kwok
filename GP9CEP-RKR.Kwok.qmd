@@ -88,9 +88,9 @@ Guests' selections of their favorite aspects of the dining experience and their 
 
 #### How AO2 will help achieve PO2
 
-AO2 will help achieve PO2 by identifying which aspects of the dining experience receive the most favorable evaluations, what guests report enjoying most, and which areas may require improvement.
+AO2 supports the experience and post-visit stages of the RKR customer journey by identifying the strengths and opportunities for improvement in the dining experience.
 
-Combining quantitative ratings with qualitative feedback will provide RKR with evidence to develop practical recommendations related to food quality, service delivery, atmosphere, and overall guest satisfaction. Intention to return and likelihood to recommend will provide additional insights into guests' stated future intentions rather than evidence of actual repeat visits or recommendations.
+By combining quantitative ratings with qualitative guest feedback, AO2 will provide RKR with practical recommendations to improve food quality, service delivery, atmosphere, and overall guest satisfaction. Understanding guests' intention to return and likelihood to recommend RKR will also support the restaurant's business goal of encouraging repeat visits and positive word of mouth. These measures will reflect stated behavioral intentions rather than actual repeat visits or recommendations.
 
 
 ### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
@@ -696,7 +696,7 @@ Atmosphere and the physical environment represent another important dimension of
 
 Previous restaurant models also connect customer satisfaction with future behavioral intentions, including returning to a restaurant and recommending it to others [@arora2006]. Accordingly, the RKR survey includes intention to return for both same-day and previous guests, while likelihood to recommend is measured among same-day guests. These variables will be treated as secondary indicators of stated behavioral intentions rather than evidence of actual repeat visits or recommendations.
 
-Although perceived value is included in several restaurant satisfaction models, it will not be treated as a primary dimension in AO2. The current objective focuses on food quality, service quality, atmosphere/physical environment, and overall satisfaction. The survey includes value for money as one of the options guests may select when identifying what they enjoyed most, but it does not include a separate perceived-value rating scale. This distinction helps maintain consistency between the theoretical framework and the measurements included in the questionnaire.
+Perceived value is also relevant to understanding the RKR dining experience. The current survey includes value for money as one of the options guests may select when identifying the aspects they enjoyed most. The frequency and percentage of guests selecting this option will provide supplementary insights into perceived value. Additionally, publicly available OpenTable value ratings will provide complementary secondary context. These indicators will be analyzed separately and will not be interpreted as a comprehensive measure of perceived value. Any further changes to the survey instrument will be subject to faculty lead feedback.
 
 These established models support the development of the RKR Guest Experience & Satisfaction Survey in Qualtrics. The questionnaire is designed for consenting adults aged 18 or older who have dined at RKR. It distinguishes between guests who dined at the restaurant on the survey day and those who visited previously. Same-day guests provide detailed evaluations of food quality, service quality, and atmosphere, while previous guests provide broader evaluations based on their most recent visit. Both groups report overall satisfaction and intention to return. The survey also includes questions about positive dining experiences and opportunities for improvement.
 
@@ -871,6 +871,7 @@ As can be expected, no complete list of RKR's current or prospective guests exis
 
 On the other hand, this frame has clear gaps. BRP participants are business students in participating courses, so faculty, staff, alumni, and community members fall outside it, and many students may never have dined at RKR. Faculty, staff, and community members are RKR's confirmed current guests, so a BRP-only sample would say little about the actual dining experience. As such, the team will seek approval to add channels that reach actual RKR guests, such as the Concierge and RKR's social media accounts, and any added channel will be described here once approved.
 
+
 ### Sampling Method (Leeann Lewis-Waddell)
 
 The survey will use convenience sampling, a nonprobability technique in which respondents are selected based on accessibility rather than chance. The textbook specifically identifies students and members of social organizations as common examples [@malhotra2013], which describes the BRP directly. All respondents must consent and confirm they are at least 18 years old, and participation is voluntary and anonymous.
@@ -970,6 +971,8 @@ The analysis will retain the original survey response categories and report vali
 
 AO2 will use descriptive statistical analysis and qualitative thematic coding to evaluate guests' dining experiences at The Restaurant at Kellogg Ranch (RKR). Primary data will be collected through the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. The analysis will focus on consenting adults aged 18 or older who have dined at RKR, either on the survey day or during a previous visit. Data collection will begin after the applicable institutional review and authorization requirements have been satisfied.
 
+The proposed recruitment strategy for AO2 will prioritize same-day guests through an on-site QR code linked to the Qualtrics survey. Eligible guests will be invited to voluntarily complete the questionnaire following their dining experience at RKR. Previous guests may also participate through additional approved recruitment channels, if available. Data collection is tentatively planned to begin in February 2027, subject to coordination with RKR and the necessary institutional approvals. The target sample size will be determined based on restaurant guest volume and the feasible data collection period.
+
 The questionnaire uses screening and branching logic to distinguish between same-day guests and previous guests. Respondents who do not consent, are younger than 18, or have never visited RKR will be excluded from the AO2 analysis. The two eligible guest groups will be analyzed separately because they answer different sets of questions.
 
 For same-day guests, the quantitative analysis will focus on three primary dimensions: food quality, service quality, and atmosphere/physical environment.
@@ -997,6 +1000,8 @@ The survey also asks same-day guests to identify up to two aspects they enjoyed 
 Open-ended improvement suggestions from same-day guests (Q15) and previous guests (Q21) will be analyzed through descriptive thematic coding. Responses will be reviewed and assigned relevant codes reflecting recurring issues or suggestions. Related codes will be grouped into themes such as food quality, service, atmosphere, and other categories emerging from the data. Theme frequencies will count each respondent once per theme.
 
 Reservation method (Q5), reservation ease (Q7), and restaurant discovery channel (Q16) may be summarized as supplementary information about the same-day guest experience. Reservation ease will be evaluated only among respondents who personally made a reservation and were shown Q7 through the questionnaire's display logic.
+
+Party size, dining occasion, and visit frequency will be examined as descriptive grouping variables to better understand the characteristics of participating guests. Where sufficient responses are available, these variables may support exploratory comparisons of guest satisfaction and dining experience ratings across different customer groups. These comparisons will be interpreted descriptively rather than as evidence of causal or moderating effects.
 
 If sufficient usable responses are available, exploratory Spearman rank correlations may be considered to examine associations between selected experience ratings and overall satisfaction within a comparable respondent group. These analyses will be secondary to the descriptive objectives and will not be interpreted as causal relationships.
 
@@ -1037,6 +1042,9 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 | Favorite menu item (Q23) | Open-ended response | Qualitative food-related feedback |
 | Improvement suggestions (Q15, Q21) | Open-ended responses coded into recurring themes | Qualitative identification of improvement opportunities |
 | Discovery channel (Q16) | Categorical response indicating how the guest first heard about RKR | Supplementary descriptive variable |
+| Party size | Self-reported dining party size | Descriptive grouping variable |
+| Dining occasion | Self-reported purpose of the visit | Descriptive grouping variable |
+| Visit frequency | Self-reported frequency of dining at RKR | Descriptive grouping variable |
 
 : AO2 Survey Variables
 
