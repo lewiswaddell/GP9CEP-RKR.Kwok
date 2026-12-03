@@ -67,6 +67,7 @@ Issues 23 to 36 form the baseline. Beginning with issue 37, the Fall phase moved
 
 The newsletter sits at the consideration stage of RKR's customer journey: readers already know RKR exists, and the section's job is to move them toward booking. The Concierge is internal to the Collins College, so it reaches only enrolled CCHM students and the college's faculty, and AO1's findings apply to that audience. AO1 shows which button placement and which media format send more readers to the RKR website, and RKR will use those results to decide which version of the section to keep. Clicks are the last step the newsletter can measure. Canva and OpenTable do not link a click to a completed booking, so AO1 will not claim that a design produced reservations. Instead, RKR will be advised to add a "How did you hear about us?" question at booking to capture reservations and walk-ins that started with the newsletter.
 
+
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
 - **PO2:** Identify what RKR guests value most and where improvements are needed to strengthen their overall dining experience.
@@ -90,6 +91,7 @@ Guests' selections of their favorite aspects of the dining experience and their 
 AO2 will help achieve PO2 by identifying which aspects of the dining experience receive the most favorable evaluations, what guests report enjoying most, and which areas may require improvement.
 
 Combining quantitative ratings with qualitative feedback will provide RKR with evidence to develop practical recommendations related to food quality, service delivery, atmosphere, and overall guest satisfaction. Intention to return and willingness to recommend will provide additional insights into guests' stated future intentions rather than evidence of actual repeat visits or recommendations.
+
 
 ### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
 
@@ -396,7 +398,7 @@ Our analysis focuses on restaurants that could appeal to customers looking for a
 Pomona Valley Mining Company and Coco Palm were selected as nearby comparisons because both promote scenic dining.^1,2^ The Derby in Arcadia provides a regional comparison for upscale dining and special occasions.^3^ VITA Italian Bar & Grill offers another Pomona option and emphasizes Italian food, local ingredients, and its dining atmosphere.^4^
 
 | Restaurant | Main offering | Digital marketing features | What this means for RKR |
-|:-----------------|:-----------------|:------------------|:-----------------|
+|:-----------------|:-----------------|:-------------------|:-----------------|
 | **RKR — Pomona** | Student-run restaurant with seasonal food, campus-grown ingredients, and hillside views.^7^ | Website includes menus, visitor information, OpenTable reservations, and an Instagram link.^7^ | Student involvement and campus ingredients give RKR different topics to feature in its content. |
 | **Pomona Valley Mining Company — Pomona** | Hilltop dining, Sunday brunch, and private events.^1^ | Website promotes holiday meals and events, provides menu information, and links to OpenTable reservations.^1^ | Competes for scenic dining and celebrations. Its website connects promotions to a clear reservation option. |
 | **Coco Palm — Pomona** | Cuban dining with city views and space for special occasions.^2^ | Website provides menus, reservations, online ordering, and event information.^2^ | Offers another option for local customers looking for a meal with a view or a celebration venue. |
@@ -677,6 +679,7 @@ Two research questions guide AO1:
 
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
+
 **Analytics Objective:** Evaluate RKR guests' ratings of food quality, service quality, and atmosphere/physical environment, along with overall satisfaction, to identify strengths and opportunities for improving the dining experience. Responses from same-day and previous guests will be analyzed separately because the two groups answer different survey questions.
 
 #### Existence of Well-established Models
@@ -738,6 +741,7 @@ The guiding research question is: Which aspects of the RKR dining experience—f
 The findings will help RKR identify positively evaluated aspects of the dining experience, recognize recurring customer concerns, and develop practical recommendations related to food quality, service delivery, restaurant atmosphere, and overall customer satisfaction. Intention to return and willingness to recommend will provide additional information about guests' stated future intentions.
 
 Overall, AO2 will provide an evidence-based descriptive assessment of participating guests' experiences. The analysis may identify patterns and exploratory associations, but it will not establish causation or demonstrate actual changes in repeat visits, reservations, or customer loyalty.
+
 
 ### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada) 
 
@@ -961,6 +965,7 @@ The analysis will retain the original survey response categories and report vali
 
 #### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
+
 ##### Method Used
 
 AO2 will use descriptive statistical analysis and qualitative thematic coding to evaluate guests' dining experiences at The Restaurant at Kellogg Ranch (RKR). Primary data will be collected through the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. The analysis will focus on consenting adults aged 18 or older who have dined at RKR, either on the survey day or during a previous visit. Data collection will begin after the applicable institutional review and authorization requirements have been satisfied.
@@ -1014,7 +1019,7 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 ##### Variables
 
 | Variable | Measurement or coding | Role in AO2 |
-|------------------------|------------------------|------------------------|
+|---|---|---|
 | RKR visit group (Q4) | Same-day guest, previous guest, or never visited | Eligibility screening and grouping variable |
 | Food quality (Q8) | Five five-point agreement items: taste, freshness, visual appeal, temperature, and portion size | Primary experience dimension for same-day guests |
 | Food-item quality (Q22) | Three-level quality ratings for beverages, appetizers, entrées, and desserts; N/A for items not ordered | Supplementary food-quality indicators |
@@ -1036,6 +1041,7 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 : AO2 Survey Variables
 
 The analysis will retain the original survey response categories and report valid-response denominators for each measure. Missing, skipped, not-applicable, and don't-remember responses will be distinguished and handled according to their meaning. Results from same-day and previous guests will be presented separately. Quantitative findings and recurring qualitative themes will support evidence-based recommendations for strengthening the RKR guest experience.
+
 
 #### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
 
@@ -1193,7 +1199,9 @@ To support transparency and reproducibility, the team will document the software
 
 Overall, this workflow will provide a consistent approach to analyzing RKR's available secondary data and support evidence-based recommendations across the group's digital marketing and reservation-related objectives.
 
+
 ### Sample Characteristics (Carmen Jimenez)
+
 
 The secondary datasets will consist of available observations from The Restaurant at Kellogg Ranch's (RKR) digital marketing platforms, website analytics reports, and reservation system. The identified sources include Canva website insights for The Collins Concierge, Facebook analytics from Meta Business Suite or available Sprout Social reports, Instagram Insights, OpenTable reservation records, and accessible website performance reports.
 
@@ -1239,13 +1247,14 @@ Summary tables will report the number of available observations, reporting perio
 
 Overall, describing these characteristics will help the research team understand the scope and limitations of the available secondary data. This information will support meaningful comparisons across digital marketing activities and contribute to evidence-based recommendations for improving RKR's marketing performance and reservation-related strategies.
 
+
 ### Measures (Carmen Jimenez)
 
 Secondary-data measures will be defined according to the analytics objectives established in Chapter 1 and the available digital marketing, website analytics, and reservation-related data sources identified in Chapter 2. Each measure will retain its original platform definition, and calculated metrics will be documented to ensure consistent interpretation across reporting periods.
 
 Because the project includes descriptive comparisons and exploratory associations, variables will be classified as grouping, outcome, or contextual variables according to the requirements of each analytics objective. Independent, dependent, and control variables will be identified where appropriate. These classifications will not imply causal relationships.
 
-#### Independent Variables
+#### Independent Variables 
 
 Independent or grouping variables may include newsletter design version, Facebook content and messaging category, Instagram post format, website acquisition channel, and reporting period.
 
@@ -1255,7 +1264,7 @@ For AO3, Facebook posts will be classified according to content and messaging st
 
 For AO4, website acquisition channels, landing pages, and page categories may be used to organize descriptive comparisons of website performance. These grouping variables will not automatically be interpreted as causal predictors.
 
-#### Dependent Variables
+#### Dependent Variables 
 
 Dependent or outcome variables will reflect the performance indicators associated with each analytics objective. Their measurement and calculation will depend on the data available from the corresponding platforms.
 
@@ -1269,7 +1278,7 @@ For AO4, website performance indicators may include users, sessions, page views,
 
 Across the analytics objectives, social media engagement, website activity, reservation-link clicks, and completed reservations will be treated as distinct outcomes. Observed associations will not be interpreted as evidence that a specific marketing activity caused reservations.
 
-#### Control Variables
+#### Control Variables 
 
 Reporting period, content publication date, campaign timing, and relevant calendar conditions may be considered when interpreting marketing performance.
 
@@ -1280,6 +1289,7 @@ Control variables will be included in statistical analyses only when their relev
 For each measure, the final analysis will document its source, operational definition, reporting period, unit of analysis, and calculation method. Missing values, unavailable measures, and differences in platform reporting definitions will be documented rather than estimated without supporting evidence.
 
 Overall, clearly defined secondary-data measures will support consistent comparisons across the group's analytics objectives and contribute to evidence-based recommendations for improving RKR's digital marketing and reservation-related performance.
+
 
 ### Analytics Methods to Employ
 
@@ -1434,12 +1444,248 @@ The comparisons will show associations rather than prove that format caused high
 | Content topic | Main subject of the post | Help explain differences between posts |
 | Paid promotion status | Organic, paid/boosted, or unknown | Separate posts with paid support where possible |
 
+{{< pagebreak >}}
+
+# CHAPTER 4: ANALYSIS/MODELING AND RESULTS {#sec-ch4-analysis-modeling-and-results}
+
+## AO1. Title of AO1 Here (Name of Author Here)
+
+### Introduction
+
+### Descriptive Analytics and Results
+
+### Predictive Analytics and Results
+
+### Summary Findings
+
+## AO2. Title of AO2 Here (Name of Author Here)
+
+### Introduction
+
+### Descriptive Analytics and Results
+
+### Predictive Analytics and Results
+
+### Summary Findings
+
+## AO3. Title of AO3 Here (Name of Author Here).
+
+### Introduction
+
+### Descriptive Analytics and Results
+
+### Predictive Analytics and Results
+
+### Summary Findings
+
+## AO4. Title of AO4 Here (Name of Author Here).
+
+### Introduction
+
+### Descriptive Analytics and Results
+
+### Predictive Analytics and Results
+
+### Summary Findings
+
+## AO5. Title of AO5 Here (Name of Author Here)
+
+### Introduction
+
+### Descriptive Analytics and Results
+
+### Predictive Analytics and Results
+
+### Summary Findings
+
+------------------------------------------------------------------------
+
+{{< pagebreak >}}
+
+# CHAPTER 5: DATA-INFORMED MARKETING STRATEGY AND CONCLUSION {#sec-ch5-data-informed-marketing-strategy-and-conclusion}
+
+<br>
+
+## AO1. Title of AO1 Here (Name of Author Here)
+
+### Summary of Findings from Data Analysis - AO1
+
+### Do A
+
+### Implement B
+
+### Change C to D
+
+<br>
+
+## AO2. Title of AO2 Here (Name of Author Here)
+
+### Summary of Findings from Data Analysis – AO2
+
+### Do E
+
+### Implement F
+
+### Change G to H
+
+## AO3. Title of AO3 Here (Name of Author Here)
+
+### Summary of Findings from Data Analysis – AO3
+
+### Do I
+
+### Implement J
+
+### Change K to L
+
+## AO4. Title of AO4 Here (Name of Author Here)
+
+### Summary of Findings from Data Analysis – AO4
+
+### Do M
+
+### Implement N
+
+### Change O to P
+
+## AO5. Title of AO5 Here (Name of Author Here)
+
+### Summary of Findings from Data Analysis – AO5
+
+### Do Q
+
+### Implement R
+
+### Change S to T
+
+## **Concrete Digital Marketing Plan** {#sec-digital-marketing-implementation-plan}
+
+### Target Market
+
+### Positioning and Perceptual Map
+
+### Brand Persona
+
+### Campaign Objectives
+
+### SEO Strategy
+
+#### SEO Goals
+
+#### Keyword Research and Ranking
+
+#### Keyword Mapping
+
+#### SEO Content Recommendations
+
+### Website and Landing Page Plan
+
+#### Website Objectives
+
+#### Relevant Website KPIs
+
+#### Website Structure and Outline
+
+#### Specific Page Recommendations
+
+#### Mock Website or Landing Page
+
+### Social Media Strategy
+
+#### Social Media Objectives
+
+#### Relevant Social Media KPIs
+
+#### Use of UTM Tracking and GA4
+
+#### Platform Selection
+
+#### Social Media Profile Recommendations
+
+#### Social Media Engagement Strategies
+
+#### New Content Creation
+
+#### Content Curation
+
+#### Mock Social Media Posts
+
+### Email Marketing Strategy
+
+#### Email Marketing Objectives
+
+#### Relevant Email KPIs
+
+#### Use of UTM Tracking and GA4
+
+#### Email Content Plan
+
+#### Mock Email
+
+#### A/B Testing Plan
+
+### Paid Advertising Strategy
+
+#### Paid Advertising Objectives
+
+#### Search Advertising
+
+#### Display Advertising
+
+#### Social Media Advertising
+
+#### Paid Advertising Budget Allocation
+
+### Other Digital Marketing Channel and Tactics
+
+#### Conversion Rate Optimization
+
+#### Mobile Application
+
+#### Affiliate Marketing
+
+#### Influencer Campaigns
+
+### Implementation Timeline
+
+## **Implementation of the Concrete Digital Marketing Plan** {#sec-implementation-digital-marketing-plan}
+
+## Post Implementation Analysis on the Effectiveness of the Implementation {#sec-post-implementation-analysis}
+
+### **Measurement and Post-Implementation Analysis**
+
+#### KPI Baseline Before Implementation
+
+#### KPI Targets After Implementation
+
+#### Implementation Effectiveness Analysis
+
+## Conclusion and Recommendations {#sec-conclusion-recommendations}
+
+## Limitations for Theory and Practice {#sec-limitations}
+
+### Limitations for Theory
+
+### Limitations for Practice
+
+## Future Directions {#sec-future-directions}
+
+### Directions for Future Research
+
+### Directions for Future Marketing Efforts
+
+------------------------------------------------------------------------
+
+{{< pagebreak >}}
+
 # REFERENCES {#sec-references}
 
 ::: {#refs}
 :::
 
 ------------------------------------------------------------------------
+
+<br>
 
 {{< pagebreak >}}
 
@@ -1454,7 +1700,6 @@ The comparisons will show associations rather than prove that format caused high
 - [Service Menu Customer Survey 2026](https://livecsupomona-my.sharepoint.com/:i:/g/personal/lewiswaddell_cpp_edu/IQBKzOb9HFdsS4ad6j6Xw9qfAcedJT7no03BPH77Hmi1lc0?e=wU0ta1)
 
 ## Survey Instrument
-
 https://cpp.pdx1.qualtrics.com/jfe1/preview/previewId/dded2006-cbb2-449b-9247-bba5f182acf2/SV_6fLHikspXVT4s3c?Q_CHL=preview&Q_SurveyVersionID=current
 
 ## Data
@@ -1478,3 +1723,4 @@ https://cpp.pdx1.qualtrics.com/jfe1/preview/previewId/dded2006-cbb2-449b-9247-bb
 ## IRB Approval
 
 ## Other Technical Details
+
