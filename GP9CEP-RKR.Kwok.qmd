@@ -90,7 +90,7 @@ Guests' selections of their favorite aspects of the dining experience and their 
 
 AO2 will help achieve PO2 by identifying which aspects of the dining experience receive the most favorable evaluations, what guests report enjoying most, and which areas may require improvement.
 
-Combining quantitative ratings with qualitative feedback will provide RKR with evidence to develop practical recommendations related to food quality, service delivery, atmosphere, and overall guest satisfaction. Intention to return and willingness to recommend will provide additional insights into guests' stated future intentions rather than evidence of actual repeat visits or recommendations.
+Combining quantitative ratings with qualitative feedback will provide RKR with evidence to develop practical recommendations related to food quality, service delivery, atmosphere, and overall guest satisfaction. Intention to return and likelihood to recommend will provide additional insights into guests' stated future intentions rather than evidence of actual repeat visits or recommendations.
 
 
 ### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
@@ -189,7 +189,7 @@ RKR's main business objective is to develop sustainable customer demand and gene
 
 The initial project proposal identifies several objectives that support this direction, including understanding RKR's market position, identifying priority customer segments, analyzing reservation patterns, evaluating the digital customer journey, and improving marketing effectiveness [@kwok2026].
 
-Another important priority is understanding and improving the customer experience. Evaluating guest perceptions of food quality, service quality, atmosphere, and overall satisfaction can help RKR identify strengths and opportunities for improvement. Feedback regarding intention to return and willingness to recommend can also provide useful information about customers' future behavioral intentions [@ryu2012].
+Another important priority is understanding and improving the customer experience. Evaluating guest perceptions of food quality, service quality, atmosphere, and overall satisfaction can help RKR identify strengths and opportunities for improvement. Feedback regarding intention to return and likelihood to recommend can also provide useful information about customers' future behavioral intentions [@ryu2012].
 
 Digital marketing is another key focus. RKR needs to better understand how its website, email communications, and social media content contribute to customer engagement and reservation-related activity. Analyzing this information can help identify more effective communication strategies and opportunities to improve the customer journey from initial awareness to reservation.
 
@@ -359,7 +359,7 @@ One of RKR's communication channels is The Collins Concierge, a newsletter creat
 
 Facebook and Instagram are additional sources of digital marketing performance data. Through Meta Business Suite, Instagram Insights, and other available platform reports, the team may examine metrics such as reach, impressions, reactions, comments, shares, saves, and link clicks. These indicators can help evaluate audience engagement and compare the performance of different content and messaging strategies. Facebook data will support AO3, while Instagram performance metrics will support AO5. Data availability will depend on account access, reporting periods, and the metrics provided by each platform.
 
-OpenTable provides an important source of reservation-related information because guests can use the platform to book tables at RKR. Available reservation records may help the team identify booking patterns and changes in reservation activity across reporting periods. However, reservation activity must be distinguished from marketing engagement. Without reliable attribution data, the team cannot determine whether a particular social media post, newsletter interaction, or website visit directly resulted in a reservation.
+OpenTable provides both reservation-related information and publicly available guest-review data for RKR. Reservation records may help the team identify booking patterns and changes in reservation activity across reporting periods. For AO2, the available review information from June through October 2026 includes overall guest ratings and category ratings for food, service, ambiance, and value. This review information will be used as supplemental secondary context alongside the Qualtrics survey and will be summarized separately because it consists of self-selected, platform-aggregated observations rather than individual survey responses. Reservation activity must also be distinguished from marketing engagement; without reliable attribution data, the team cannot determine whether a particular social media post, newsletter interaction, or website visit directly resulted in a reservation.
 
 Website analytics may provide additional information about how visitors discover and interact with RKR's online content. These data can provide context for evaluating website performance and identifying potential opportunities for improvement. The team will document the sources and definitions of the metrics actually available for analysis.
 
@@ -694,7 +694,7 @@ Service quality concerns how restaurant employees interact with guests and deliv
 
 Atmosphere and the physical environment represent another important dimension of restaurant customer satisfaction. These characteristics influence how guests perceive the dining setting and their overall experience. Han and Ryu examined relationships among the physical environment, price perception, customer satisfaction, and restaurant loyalty [@han2009]. Heung and Gu also explored the role of the physical environment in shaping customers' evaluations and behavioral responses [@heung2012]. At RKR, the survey measures three atmosphere-related attributes: the pleasantness of the restaurant atmosphere, cleanliness of the dining area, and dining comfort. These measures will help identify how participating guests evaluate the restaurant environment without assuming that every physical characteristic has been assessed.
 
-Previous restaurant models also connect customer satisfaction with future behavioral intentions, including returning to a restaurant and recommending it to others [@arora2006]. Accordingly, the RKR survey includes intention to return for both same-day and previous guests, while willingness to recommend is measured among same-day guests. These variables will be treated as secondary indicators of stated behavioral intentions rather than evidence of actual repeat visits or recommendations.
+Previous restaurant models also connect customer satisfaction with future behavioral intentions, including returning to a restaurant and recommending it to others [@arora2006]. Accordingly, the RKR survey includes intention to return for both same-day and previous guests, while likelihood to recommend is measured among same-day guests. These variables will be treated as secondary indicators of stated behavioral intentions rather than evidence of actual repeat visits or recommendations.
 
 Although perceived value is included in several restaurant satisfaction models, it will not be treated as a primary dimension in AO2. The current objective focuses on food quality, service quality, atmosphere/physical environment, and overall satisfaction. The survey includes value for money as one of the options guests may select when identifying what they enjoyed most, but it does not include a separate perceived-value rating scale. This distinction helps maintain consistency between the theoretical framework and the measurements included in the questionnaire.
 
@@ -716,7 +716,7 @@ Potential limitations include convenience sampling, nonresponse bias, recall bia
 
 Additional primary-data analysis is required to identify the strengths and improvement opportunities associated with the RKR dining experience. Survey responses will be examined using descriptive statistics, including valid response counts, percentages, rating distributions, and appropriate measures of central tendency.
 
-For same-day guests, the analysis will focus on five food quality attributes, five service quality attributes, and three atmosphere attributes. These items will be evaluated individually to identify the highest- and lowest-rated aspects of the dining experience. Overall satisfaction, intention to return, and willingness to recommend will be summarized separately.
+For same-day guests, the analysis will focus on five food quality attributes, five service quality attributes, and three atmosphere attributes. These items will be evaluated individually to identify the highest- and lowest-rated aspects of the dining experience. Overall satisfaction, intention to return, and likelihood to recommend will be summarized separately.
 
 Previous guests' responses will be examined using their broader evaluations of food quality, service quality, atmosphere, overall satisfaction, and intention to return. Results from the two guest groups will be presented separately because the questionnaires differ in their level of detail and response options.
 
@@ -738,7 +738,7 @@ Distinguishing between same-day and previous guests is important because the que
 
 The guiding research question is: Which aspects of the RKR dining experience—food quality, service quality, and atmosphere/physical environment—receive the highest and lowest ratings among same-day guests, and what do current and previous guests report about their overall satisfaction and opportunities for improvement?
 
-The findings will help RKR identify positively evaluated aspects of the dining experience, recognize recurring customer concerns, and develop practical recommendations related to food quality, service delivery, restaurant atmosphere, and overall customer satisfaction. Intention to return and willingness to recommend will provide additional information about guests' stated future intentions.
+The findings will help RKR identify positively evaluated aspects of the dining experience, recognize recurring customer concerns, and develop practical recommendations related to food quality, service delivery, restaurant atmosphere, and overall customer satisfaction. Intention to return and likelihood to recommend will provide additional information about guests' stated future intentions.
 
 Overall, AO2 will provide an evidence-based descriptive assessment of participating guests' experiences. The analysis may identify patterns and exploratory associations, but it will not establish causation or demonstrate actual changes in repeat visits, reservations, or customer loyalty.
 
@@ -980,7 +980,7 @@ Service quality will be evaluated through five five-point agreement items addres
 
 Atmosphere and physical environment will be measured through three five-point agreement items evaluating the pleasantness of the restaurant atmosphere, cleanliness of the dining area, and dining comfort (Q10).
 
-Overall satisfaction (Q11), intention to return (Q12), and willingness to recommend RKR (Q13) will be examined separately using their respective five-category response scales.
+Overall satisfaction (Q11), intention to return (Q12), and likelihood to recommend RKR (Q13) will be examined separately using their respective five-category response scales.
 
 For previous guests, the survey collects information about the recency of their most recent visit (Q17), general evaluations of food quality, service quality, and atmosphere (Q18), overall satisfaction (Q19), intention to return (Q20), and suggestions for improvement (Q21). These responses will provide additional insights into previous dining experiences without being treated as equivalent to the more detailed same-day evaluations.
 
@@ -990,7 +990,7 @@ Descriptive statistics will include valid response counts, frequencies, percenta
 
 Each of the 13 primary experience attributes will initially be examined separately. Dimension-level averages may be calculated if the items demonstrate sufficient conceptual coherence and internal consistency. Any composite scoring rules, including the treatment of missing responses, will be established before analysis. Otherwise, results will be reported at the individual-item level.
 
-The analysis will identify the highest- and lowest-rated aspects of food quality, service quality, and atmosphere among same-day guests. Summary tables and visualizations will display the distribution of guest ratings. Overall satisfaction, intention to return, and willingness to recommend will be summarized separately. These indicators will describe stated perceptions and intentions rather than evidence of actual repeat visits or recommendations.
+The analysis will identify the highest- and lowest-rated aspects of food quality, service quality, and atmosphere among same-day guests. Summary tables and visualizations will display the distribution of guest ratings. Overall satisfaction, intention to return, and likelihood to recommend will be summarized separately. These indicators will describe stated perceptions and intentions rather than evidence of actual repeat visits or recommendations.
 
 The survey also asks same-day guests to identify up to two aspects they enjoyed most about their dining experience (Q14). These selections will be summarized using response counts and percentages of eligible respondents. An additional open-ended question asks guests to identify their favorite menu item (Q23).
 
@@ -1029,9 +1029,9 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 | Previous guest evaluations (Q18) | Three five-point agreement items assessing food, service, and atmosphere; Don't remember/N/A available | Experience dimensions for previous guests |
 | Overall satisfaction (Q11, Q19) | Five-category satisfaction scale; Q19 includes Don't remember | Overall guest-experience outcome |
 | Intention to return (Q12, Q20) | Five-category likelihood scale | Secondary behavioral intention |
-| Willingness to recommend (Q13) | Five-category likelihood scale | Secondary behavioral intention for same-day guests |
+| Likelihood to recommend (Q13) | Five-category likelihood scale | Secondary behavioral intention for same-day guests |
 | Visit recency (Q17) | Ordered categories indicating when the previous guest last visited RKR | Descriptive characteristic |
-| Reservation method (Q5) | Online, phone, walk-in, someone else, other, or unsure | Descriptive contextual variable |
+| Reservation method (Q5) | Through the RKR website (via OpenTable), directly through OpenTable (website or app), by phone, walk-in, someone else made the reservation, other (specify), or not sure | Descriptive contextual variable |
 | Reservation ease (Q7) | Five-category ease scale for respondents who personally made a reservation | Supplementary reservation-experience indicator |
 | Favorite aspects (Q14) | Multiple-response item allowing up to two selections | Identification of reported guest strengths |
 | Favorite menu item (Q23) | Open-ended response | Qualitative food-related feedback |
@@ -1183,7 +1183,7 @@ Our team will create data visualizations using RStudio or Positron after the sec
 
 The secondary data analysis will follow a structured and reproducible workflow to prepare, organize, and analyze the digital marketing, website performance, and reservation-related data available for The Restaurant at Kellogg Ranch (RKR). These procedures will support the group's analytics objectives while maintaining consistency in data preparation and recognizing the differences between reporting platforms.
 
-The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Meta Business Suite, Instagram Insights, or Sprout Social reports, and OpenTable reservation records. Website performance information from the RKR Website Report in Looker Studio and other accessible analytics sources may also be included where relevant to AO4. Data access, reporting periods, and export availability will be documented before analysis.
+The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Meta Business Suite, Instagram Insights, or Sprout Social reports, OpenTable reservation records, and publicly available OpenTable guest-review data. For AO2, the review data cover June through October 2026 and include overall ratings and category ratings for food, service, ambiance, and value. Website performance information from the RKR Website Report in Looker Studio and other accessible analytics sources may also be included where relevant to AO4. Data access, reporting periods, platform definitions, and export availability will be documented before analysis.
 
 Data preparation and analysis will be conducted using the analytical tools adopted by the team, including R in Positron or RStudio where applicable. Available datasets will be imported and examined to identify variable names, data types, reporting dates, missing values, duplicate records, and potential inconsistencies. Original data files will be preserved to allow verification of the cleaning and processing procedures.
 
@@ -1203,9 +1203,9 @@ Overall, this workflow will provide a consistent approach to analyzing RKR's ava
 ### Sample Characteristics (Carmen Jimenez)
 
 
-The secondary datasets will consist of available observations from The Restaurant at Kellogg Ranch's (RKR) digital marketing platforms, website analytics reports, and reservation system. The identified sources include Canva website insights for The Collins Concierge, Facebook analytics from Meta Business Suite or available Sprout Social reports, Instagram Insights, OpenTable reservation records, and accessible website performance reports.
+The secondary datasets will consist of available observations from RKR’s digital marketing platforms, website analytics reports, reservation system, and publicly available guest-review platforms. Identified sources include Canva website insights for The Collins Concierge, Facebook analytics from Meta Business Suite or available Sprout Social reports, Instagram Insights, OpenTable reservation records, publicly available OpenTable guest-review data from June through October 2026, and accessible website performance reports.
 
-The unit of analysis will vary according to the data source and the corresponding analytics objective. For The Collins Concierge, observations may represent individual newsletter versions or reporting periods. Facebook and Instagram datasets may contain individual posts and their associated engagement metrics. OpenTable records may represent individual reservations or aggregated reservation activity, depending on the level of information available to the team.
+The unit of analysis will vary according to the data source and the corresponding analytics objective. For The Collins Concierge, observations may represent individual newsletter versions or reporting periods. Facebook and Instagram datasets may contain individual posts and their associated engagement metrics. For AO2, OpenTable review data will be treated as platform-level review or rating observations or summaries, rather than individual Qualtrics respondents. OpenTable reservation records may represent individual reservations or aggregated reservation activity, depending on the level of information available to the team.
 
 Website analytics may provide aggregated observations related to website traffic, acquisition channels, landing pages, and page-level engagement during specified reporting periods. These records will be examined separately from newsletter, social media, and reservation data because their measurement definitions and units of analysis differ.
 
@@ -1250,7 +1250,7 @@ Overall, describing these characteristics will help the research team understand
 
 ### Measures (Carmen Jimenez)
 
-Secondary-data measures will be defined according to the analytics objectives established in Chapter 1 and the available digital marketing, website analytics, and reservation-related data sources identified in Chapter 2. Each measure will retain its original platform definition, and calculated metrics will be documented to ensure consistent interpretation across reporting periods.
+Secondary-data measures will be defined according to the analytics objectives established in Chapter 1 and the available digital marketing, website analytics, reservation-related, and guest-review data sources identified in Chapter 2. For AO2, OpenTable review measures will include the review period from June through October 2026, the number of available reviews, the overall guest rating, and category ratings for food, service, ambiance, and value. Each measure will retain its original platform definition, and calculated metrics will be documented to ensure consistent interpretation across reporting periods.
 
 Because the project includes descriptive comparisons and exploratory associations, variables will be classified as grouping, outcome, or contextual variables according to the requirements of each analytics objective. Independent, dependent, and control variables will be identified where appropriate. These classifications will not imply causal relationships.
 
@@ -1322,7 +1322,7 @@ The analysis will use issue-level data and report the number of issues in each d
 
 ##### Method Used
 
-AO2 will primarily use primary data collected through the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. No separate secondary-data analysis is planned for this objective because the available digital marketing, website analytics, and reservation records do not directly measure guests' evaluations of their dining experiences.
+AO2 will use Qualtrics responses as its primary data source. Publicly available OpenTable guest-review data from June through October 2026 will be summarized as supplemental secondary context. These review data include overall ratings and category ratings for food, service, ambiance, and value. They will be analyzed separately from the Qualtrics survey and will not replace survey measures or be interpreted as representative of all RKR guests.
 
 The survey will collect feedback from eligible adults who have dined at RKR, including same-day and previous guests. Descriptive statistical analysis and qualitative thematic coding will be used to evaluate food quality, service quality, atmosphere/physical environment, overall satisfaction, and opportunities for improvement. The detailed methodology is presented in Chapter 3 under Survey Data – Analytics Methods to Employ – AO2.
 
@@ -1334,9 +1334,7 @@ Although secondary data may provide useful background information about RKR's ma
 
 ##### Variables
 
-No separate secondary-data variables are required for AO2. Its primary variables include food quality, service quality, atmosphere/physical environment, overall satisfaction, intention to return, and willingness to recommend, where applicable.
-
-These variables and their measurement procedures are defined in Chapter 3 under Survey Data – Analytics Methods to Employ – AO2.
+AO2's primary variables include food quality, service quality, atmosphere/physical environment, overall satisfaction, intention to return, and likelihood to recommend, where applicable. Secondary contextual variables may include the review period, the number of available OpenTable reviews, the overall rating, and category ratings for food, service, ambiance, and value. These platform measures will be reported separately from the Qualtrics variables and will not be pooled with survey responses.
 
 #### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
 
