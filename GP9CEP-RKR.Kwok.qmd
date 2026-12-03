@@ -67,7 +67,6 @@ Issues 23 to 36 form the baseline. Beginning with issue 37, the Fall phase moved
 
 The newsletter sits at the consideration stage of RKR's customer journey: readers already know RKR exists, and the section's job is to move them toward booking. The Concierge is internal to the Collins College, so it reaches only enrolled CCHM students and the college's faculty, and AO1's findings apply to that audience. AO1 shows which button placement and which media format send more readers to the RKR website, and RKR will use those results to decide which version of the section to keep. Clicks are the last step the newsletter can measure. Canva and OpenTable do not link a click to a completed booking, so AO1 will not claim that a design produced reservations. Instead, RKR will be advised to add a "How did you hear about us?" question at booking to capture reservations and walk-ins that started with the newsletter.
 
-
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
 - **PO2:** Identify what RKR guests value most and where improvements are needed to strengthen their overall dining experience.
@@ -92,12 +91,11 @@ AO2 supports the experience and post-visit stages of the RKR customer journey by
 
 By combining quantitative ratings with qualitative guest feedback, AO2 will provide RKR with practical recommendations to improve food quality, service delivery, atmosphere, and overall guest satisfaction. Understanding guests' intention to return and likelihood to recommend RKR will also support the restaurant's business goal of encouraging repeat visits and positive word of mouth. These measures will reflect stated behavioral intentions rather than actual repeat visits or recommendations.
 
-
-### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
+### AO3. Facebook Content and Engagement Performance Analysis (Luis Ahumada)
 
 - **PO3:** Develop an evidence-based Facebook marketing strategy designed to support reservation growth at The Restaurant at Kellogg Ranch.
 
-- **AO3:** Analyze associations between facebook content and messaging strategies, engagement metrics, and OpenTable reservation activity.
+- **AO3:** Analyze Facebook content themes, messaging strategies, and engagement performance through historical data analysis and content testing to inform the development and implementation of a Facebook marketing strategy.
 
 - **Data Source:** RKR-related Facebook performance data from Sprout Social, including post-level engagement metrics and clicks, along with client-provided OpenTable reservation and guest activity data provided by the RKR team.
 
@@ -353,11 +351,11 @@ Our group has not currently identified a formal loyalty or rewards program for R
 
 ### Analytics Infrastructure (Carmen Jimenez)
 
-The Restaurant at Kellogg Ranch (RKR) uses several digital platforms to communicate with customers, promote its dining services, and manage reservations. These platforms provide valuable sources of information for evaluating digital marketing performance, customer engagement, and reservation-related activity. The main data sources identified for this project include Canva, Meta Business Suite, Instagram Insights, OpenTable, and available website analytics reports. In addition, Group 9 has developed a Qualtrics survey to collect primary data on guests' dining experiences and overall satisfaction.
+The Restaurant at Kellogg Ranch (RKR) uses several digital platforms to communicate with customers, promote its dining services, and manage reservations. These platforms provide valuable sources of information for evaluating digital marketing performance, customer engagement, and reservation-related activity. The main data sources identified for this project include Canva, Sprout Social Suite, Instagram Insights, OpenTable, and available website analytics reports. In addition, Group 9 has developed a Qualtrics survey to collect primary data on guests' dining experiences and overall satisfaction.
 
 One of RKR's communication channels is The Collins Concierge, a newsletter created using Canva. The newsletter provides restaurant information and encourages readers to explore reservation options. Canva website insights can provide metrics such as page views and clicks on the "Reserve a Table" button. These data will support AO1 by helping the team evaluate newsletter design changes and compare engagement across different versions. However, additional tracking is necessary to determine whether these interactions result in completed reservations.
 
-Facebook and Instagram are additional sources of digital marketing performance data. Through Meta Business Suite, Instagram Insights, and other available platform reports, the team may examine metrics such as reach, impressions, reactions, comments, shares, saves, and link clicks. These indicators can help evaluate audience engagement and compare the performance of different content and messaging strategies. Facebook data will support AO3, while Instagram performance metrics will support AO5. Data availability will depend on account access, reporting periods, and the metrics provided by each platform.
+Facebook and Instagram are additional sources of digital marketing performance data. Through Sprout Social, Instagram Insights, and other available platform reports, the team may examine metrics such as reach, impressions, reactions, comments, shares, saves, and link clicks. These indicators can help evaluate audience engagement and compare the performance of different content and messaging strategies. Facebook data will support AO3, while Instagram performance metrics will support AO5. Data availability will depend on account access, reporting periods, and the metrics provided by each platform.
 
 OpenTable provides both reservation-related information and publicly available guest-review data for RKR. Reservation records may help the team identify booking patterns and changes in reservation activity across reporting periods. For AO2, the available review information from June through October 2026 includes overall guest ratings and category ratings for food, service, ambiance, and value. This review information will be used as supplemental secondary context alongside the Qualtrics survey and will be summarized separately because it consists of self-selected, platform-aggregated observations rather than individual survey responses. Reservation activity must also be distinguished from marketing engagement; without reliable attribution data, the team cannot determine whether a particular social media post, newsletter interaction, or website visit directly resulted in a reservation.
 
@@ -398,7 +396,7 @@ Our analysis focuses on restaurants that could appeal to customers looking for a
 Pomona Valley Mining Company and Coco Palm were selected as nearby comparisons because both promote scenic dining.^1,2^ The Derby in Arcadia provides a regional comparison for upscale dining and special occasions.^3^ VITA Italian Bar & Grill offers another Pomona option and emphasizes Italian food, local ingredients, and its dining atmosphere.^4^
 
 | Restaurant | Main offering | Digital marketing features | What this means for RKR |
-|:-----------------|:-----------------|:-------------------|:-----------------|
+|:-----------------|:-----------------|:------------------|:-----------------|
 | **RKR — Pomona** | Student-run restaurant with seasonal food, campus-grown ingredients, and hillside views.^7^ | Website includes menus, visitor information, OpenTable reservations, and an Instagram link.^7^ | Student involvement and campus ingredients give RKR different topics to feature in its content. |
 | **Pomona Valley Mining Company — Pomona** | Hilltop dining, Sunday brunch, and private events.^1^ | Website promotes holiday meals and events, provides menu information, and links to OpenTable reservations.^1^ | Competes for scenic dining and celebrations. Its website connects promotions to a clear reservation option. |
 | **Coco Palm — Pomona** | Cuban dining with city views and space for special occasions.^2^ | Website provides menus, reservations, online ordering, and event information.^2^ | Offers another option for local customers looking for a meal with a view or a celebration venue. |
@@ -679,7 +677,6 @@ Two research questions guide AO1:
 
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
-
 **Analytics Objective:** Evaluate RKR guests' ratings of food quality, service quality, and atmosphere/physical environment, along with overall satisfaction, to identify strengths and opportunities for improving the dining experience. Responses from same-day and previous guests will be analyzed separately because the two groups answer different survey questions.
 
 #### Existence of Well-established Models
@@ -742,26 +739,25 @@ The findings will help RKR identify positively evaluated aspects of the dining e
 
 Overall, AO2 will provide an evidence-based descriptive assessment of participating guests' experiences. The analysis may identify patterns and exploratory associations, but it will not establish causation or demonstrate actual changes in repeat visits, reservations, or customer loyalty.
 
+### AO3. Facebook Content and Engagement Performance Analysis (Luis Ahumada) 
 
-### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada) 
-
-**Analytics Objective:** Analyze associations between facebook content and messaging strategies, engagement metrics, and OpenTable reservation activity.
+**Analytics Objective:** Analyze Facebook content themes, messaging strategies, and engagement performance through historical data analysis and content testing to inform the development and implementation of a Facebook marketing strategy.
 
 #### Existence of Well-established Models
 
-There are several types of models and theories that can support AO3 and help explain why different Facebook content and messaging may lead to different levels of customer engagement. The key ideas that are connected to A03 are **digital consumer engagement**, **Media Richness**, **Speech Act Theory**, **processing fluency**, the **Theory of Reasoned Action**, and **customer behavioral response**. Together these ideas help explain how customers process social media content, how the way a message is presented can affect engagement, and why engagement does not always lead directly to an actual reservation. These theories are important to AO3 because the objective looks past simply identifying which Facebook posts receive the most engagement and also considers whether those patterns are connected to OpenTable reservation activity. 
+There are several types of models and theories that can support AO3 and help explain why different Facebook content and messaging may lead to different levels of customer engagement. The key ideas that are connected to A03 are **digital consumer engagement**, **Media Richness**, **Speech Act Theory**, **processing fluency**, the **Theory of Reasoned Action**, and **customer behavioral response**. Together these ideas help explain how customers process social media content, how the way a message is presented can affect engagement, and why engagement does not always lead directly to an actual reservation. These theories are important to AO3 because the objective looks past simply identifying which Facebook posts receive the most engagement and also considers reservation activity to provide context for future Facebook marketing strategies.
 
 **Processing fluency** helps explain why visual representation of content may affect engagement. Philp, Jacobson, and Pance found that consumers responded better to food images that were easier to recognize and understand [@philp2022]. Drossos, Coursaris, and Kagiouli’s study found that Facebook posts using images and emotional or transformational appeals had a higher rate of engagement [@drossos2024]. Their study also showed that posts with higher interaction did not always perform better. Together, these findings support AO3 because they show that Facebook performance can depend on different visuals and content characteristics, not just the topic of the content or messaging. 
 
 **Media Richness Theory and Speech Act Theory** help explain why the way a message is communicated can play a factor in a customer’s response. Manningham, Asselin, and Bourguignon performed a study on 639 Facebook posts from different restaurants and analyzed the wording, post format, and use of emojis [@manningham2024].The finding was that direct and expressive wording, along with emoji use, was tied to higher customer engagement. Velosa and Gomez-Suarez also found that when management responses matched the original social media content, customers showed higher engagement and stronger booking intention [@veloso2023]. These findings support AO3 because they show that customer response can really depend on how content is written and presented, not just the type of content being posted. This means that when analyzing RKR Facebook content, it would make sense to compare both the type of content and the way the message within the content is communicated.
 
-**Digital consumer engagement** is also important because it shows us that not every type of engagement has the same definition behind it. Halloran and Lutz found that stronger forms of engagement, like customers commenting on a post, were more closely related to restaurant purchase frequency. Weaker measures like likes had less of a relationship with restaurant visit frequency [@halloran2021].This supports AO3 because it allows us to see that not every Facebook metric can be treated equally when deciding which strategies perform best. Yost, Zhang, and Qi also found that social media engagement was related to sales, but engagement did not explain all of the challenges in business performance [@yost2021]. These findings show that engagement can be useful for AO3, but it should not be used on its own to determine whether a specific Facebook marketing strategy is successful or not, instead tying it to reservation activity can help support the final decision. 
+**Digital consumer engagement** is also important because it shows us that not every type of engagement has the same definition behind it. Halloran and Lutz found that stronger forms of engagement, like customers commenting on a post, were more closely related to restaurant purchase frequency. Weaker measures like likes had less of a relationship with restaurant visit frequency [@halloran2021].This supports AO3 because it allows us to see that not every Facebook metric can be treated equally when deciding which strategies perform best. Yost, Zhang, and Qi also found that social media engagement was related to sales, but engagement did not explain all of the challenges in business performance [@yost2021]. These findings show that engagement can be useful for AO3, but it should not be used on its own to determine whether a specific Facebook marketing strategy is successful or not.Instead, examining reservation activity alongside Facebook performance can help support the final decision.
 
-**The Theory of Reasoned Act and customer behavioral response** explain why customer intention shouldn’t be treated the same as actual behavior. Hanaysha’s study found that interactivity, relevance, informativeness, and entertainment were positively related to brand engagement, and the higher engagement was tied to higher purchase intention [@hanaysha2022]. So this supports the idea that social media content can affect consumer response, but the challenge is that  the study measured intention instead of actual customer behavior. Simonetti and Bigne also found a similar result when they performed a study measuring restaurant-related social media cues. Their findings showed that restaurant images were important for capturing initial attention, while reviews and ratings also played a factor on how customers evaluated the restaurant [@simonetti2022]. These findings challenge AO3 because they tell us that a customer can respond in a positive manner to a content being posted, but this doesn’t necessarily mean that they intend to visit the restaurant without actually making a reservation. Again, this is why looking at more than just Facebook engagement is important for AO3, as it will strengthen the final decision on what Facebook Strategy works best. 
+**The Theory of Reasoned Action and customer behavioral response** explain why customer intention shouldn’t be treated the same as actual behavior. Hanaysha’s study found that interactivity, relevance, informativeness, and entertainment were positively related to brand engagement, and the higher engagement was tied to higher purchase intention [@hanaysha2022]. So this supports the idea that social media content can affect consumer response, but the challenge is that  the study measured intention instead of actual customer behavior. Simonetti and Bigne also found a similar result when they performed a study measuring restaurant-related social media cues. Their findings showed that restaurant images were important for capturing initial attention, while reviews and ratings also played a factor on how customers evaluated the restaurant [@simonetti2022]. These findings challenge AO3 because they tell us that a customer can respond in a positive manner to a content being posted, but this doesn’t necessarily mean that they intend to visit the restaurant without actually making a reservation. Again, this is why looking at more than just Facebook engagement is important for AO3, as it will strengthen the final decision on what Facebook Strategy works best. 
 
 A separate challenge that was brought up was that customer engagement might also be influenced by activity on other social media platforms. Unnava and Aravindakshan studied Facebook, Twitter, and Instagram and found that engagement on one platform could be affected by activity on another platform [@unnava2021]. Another finding was that the effects that each platform has on each other isn’t limited to a specific amount of sessions, this effect can continue over time. This is connected to AO3 because it shows us that changes in Facebook engagement or reservation activity may not be connected to Facebook on its own. RKR customers might also be exposed to content on Instagram, Youtube, CPP Newsletters, CPP Website, etc. playing a role on the customers decision of visiting the restaurant or making the reservation. Because of this, Facebook metrics should be interpreted carefully when comparing with OpenTable activity. 
 
-Overall, the research supports the main idea behind AO3, but also shows that Facebook performance should not be judged by engagement alone. The studies show that visual presentation, message style, content characteristics, and different types of engagement can play a role in how consumers respond to social media content. At the same time, the challenging studies show that engagement does not always lead to conversion because there are other factors that play a role in influencing a consumer. These factors can be purchase intention, brand attitude, information quality, and activity on other platforms. As a result of these challenges , AO3 should compare Facebook content and messaging strategies using both engagement metrics and OpenTable reservation activity instead of relying on one type of measure on its own. 
+Overall, the research supports the main idea behind AO3, but also shows that Facebook performance should not be judged by engagement alone. The studies show that visual presentation, message style, content characteristics, and different types of engagement can play a role in how consumers respond to social media content. At the same time, the challenging studies show that engagement does not always lead to conversion because there are other factors that play a role in influencing a consumer. These factors can be purchase intention, brand attitude, information quality, and activity on other platforms. As a result of these challenges, AO3 should compare Facebook content and messaging strategies using engagement metrics while also examining OpenTable reservation trends to provide additional context for customer behavior.
 
 #### Adequateness of Gathered Information
 
@@ -769,13 +765,13 @@ The information gathered for AO3 is adequate because the sources cover the key i
 
 #### Need for Additional Analysis
 
-Additional analysis is still needed because the research gathered does not completely show how Facebook affects customer response at RKR. The studies show that social media content and messaging can affect engagement, attention, and purchase or booking intent, but many of them don’t measure actual reservations or visits. For my part of the project, I will focus on RKR’s Facebook data by comparing different content types, messaging styles, and engagement metrics with available OpenTable Activity. Trackable links or QR codes can also help show if Facebook activity is connected to reservation behavior at RKR. Overall, this analysis will show what role Facebook may have within RKR’s larger digital marketing strategy.
+Additional analysis is still needed because the research gathered does not completely show how Facebook content and messaging perform at RKR. The studies show that social media content and messaging can affect engagement, attention, and purchase or booking intent, but many of them don’t measure actual reservations or visits. For my part of the project, I will focus on RKR’s Facebook data by comparing different content types, messaging styles, and engagement metrics. Facebook performance and available OpenTable activity will also be examined through a side-by-side trend analysis. Findings from the historical analysis will be used to develop and test additional Facebook content. Trackable links or QR codes may also help measure reservation-related actions if the necessary tracking capabilities are available. The findings will help inform the development and implementation of RKR’s Facebook marketing strategy.
 
 #### Assessment and Affirmation of Analytics Objectives
 
-Based on the reviewed research, AO3 should remain the same because it directly supports RKR’s larger goal of building sustainable demand. AO3 focuses on Facebook and whether specific content and messaging strategies are connected to stronger engagement and OpenTable reservation activity. 
+Based on the reviewed research, the revised AO3 remains appropriate because it directly supports RKR’s larger goal of building sustainable demand. AO3 focuses on evaluating Facebook content and messaging strategies to identify opportunities to improve engagement and support reservation growth.
 
-To complete AO3, I plan to organize RKR’s Facebook posts into different content and messaging categories and compare how they perform using metrics such as likes, comments, shares, link clicks. I can then compare these results with available OpenTable activity to see if specific Facebook Strategies are also connected to stronger reservation related behavior. These methods allow me to look at both Facebook engagement and customer behavior instead of only using social media metrics. This approach also fits with the larger project because it uses both social media performance and reservation data. 
+To complete AO3, I plan to organize RKR’s Facebook posts into different content and messaging categories and compare how they perform using metrics such as likes, comments, shares, and link clicks. I will also compare monthly Facebook performance and OpenTable reservation trends through descriptive analysis. Findings from the historical analysis will be used to develop, publish, and test additional Facebook content. The results of these tests will help inform the development of an evidence-based Facebook marketing strategy and an implementation plan for the summer. This approach fits with the larger project because it considers both social media performance and reservation activity without assuming a direct relationship between the two.
 
 ### AO4. Website Content, Navigation, and Usability (Georgia Monjarrez)
 
@@ -871,7 +867,6 @@ As can be expected, no complete list of RKR's current or prospective guests exis
 
 On the other hand, this frame has clear gaps. BRP participants are business students in participating courses, so faculty, staff, alumni, and community members fall outside it, and many students may never have dined at RKR. Faculty, staff, and community members are RKR's confirmed current guests, so a BRP-only sample would say little about the actual dining experience. As such, the team will seek approval to add channels that reach actual RKR guests, such as the Concierge and RKR's social media accounts, and any added channel will be described here once approved.
 
-
 ### Sampling Method (Leeann Lewis-Waddell)
 
 The survey will use convenience sampling, a nonprobability technique in which respondents are selected based on accessibility rather than chance. The textbook specifically identifies students and members of social organizations as common examples [@malhotra2013], which describes the BRP directly. All respondents must consent and confirm they are at least 18 years old, and participation is voluntary and anonymous.
@@ -966,7 +961,6 @@ The analysis will retain the original survey response categories and report vali
 
 #### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
-
 ##### Method Used
 
 AO2 will use descriptive statistical analysis and qualitative thematic coding to evaluate guests' dining experiences at The Restaurant at Kellogg Ranch (RKR). Primary data will be collected through the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. The analysis will focus on consenting adults aged 18 or older who have dined at RKR, either on the survey day or during a previous visit. Data collection will begin after the applicable institutional review and authorization requirements have been satisfied.
@@ -1024,7 +1018,7 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 ##### Variables
 
 | Variable | Measurement or coding | Role in AO2 |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | RKR visit group (Q4) | Same-day guest, previous guest, or never visited | Eligibility screening and grouping variable |
 | Food quality (Q8) | Five five-point agreement items: taste, freshness, visual appeal, temperature, and portion size | Primary experience dimension for same-day guests |
 | Food-item quality (Q22) | Three-level quality ratings for beverages, appetizers, entrées, and desserts; N/A for items not ordered | Supplementary food-quality indicators |
@@ -1049,34 +1043,6 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 : AO2 Survey Variables
 
 The analysis will retain the original survey response categories and report valid-response denominators for each measure. Missing, skipped, not-applicable, and don't-remember responses will be distinguished and handled according to their meaning. Results from same-day and previous guests will be presented separately. Quantitative findings and recurring qualitative themes will support evidence-based recommendations for strengthening the RKR guest experience.
-
-
-#### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
-
-##### Method Used
-
-Descriptive analysis will be used to summarize the answers to the questions on the survey that are Facebook related. Frequencies and percentages will be used for the content and messaging preference questions. The likelihood questions included in the survey will also be summarized using their ordered response categories.
-
-If there are enough responses, simple cross-tabulations can be used to compare content/messaging preferences with stated likelihood of interacting with a RKR related Facebook post or being influenced toward a reservation.
-
-These survey results will be used as supplemental information for AO3. The main analysis will use actual Facebook performance data from Sprout Social and OpenTable activity.
-
-##### Justification for the Method
-
-These methods work because the survey measures preferences and intentions rather than actual Facebook behavior. The analysis will provide supporting information about what people being surveyed prefer to see on Facebook in terms of RKR related content and how likely they say they are likely to engage with the content.
-
-Because of this, the survey will be used as supporting information, while the main AO3 analysis will focus on actual Facebook engagement metrics and OpenTable activity.
-
-##### Variables
-
-Variable
-
-|   | Coding or definition | Role in AO3 |
-|------------------------|------------------------|------------------------|
-| Facebook content preference | single choice nominal survey item | Identify preferred RKR related Facebook content types |
-| Facebook Messaging preference | single choice nominal survey item | Identify preferred messaging approaches |
-| Likelihood of interacting with an interesting RKR related Facebook post | Five category ordinal item | Measure stated engagement intention |
-| Likelihood that a Facebook post would influence reservation decision | Five category ordinal item | Measure stated reservation influence |
 
 #### AO4. Website Content, Navigation, and Usability (Georgia Monjarrez)
 
@@ -1141,7 +1107,7 @@ Survey preferences and intentions do not show actual Instagram behavior. Someone
 
 ### Data Source (Spencer Conway)
 
-We will use existing data from RKR’s marketing platforms and reservation system. This includes Canva website insights for The Collins Concierge, Facebook data from Meta Business Suite, Instagram Insights, and available OpenTable records. The data will help us look at newsletter views and clicks, social media engagement, and reservation activity.
+We will use existing data from RKR’s marketing platforms and reservation system. This includes Canva website insights for The Collins Concierge, Facebook data from Sprout Social, Instagram Insights, and available OpenTable records. The data will help us look at newsletter views and clicks, social media engagement, and reservation activity.
 
 We will work with RKR staff to get the reports or exports they can provide. The dates we use will depend on what is available. We will also note any missing information or limits on access. We will only connect reservations to a specific marketing channel if there is tracking information to support it.
 
@@ -1151,7 +1117,7 @@ The population includes all RKR newsletter issues, Facebook and Instagram posts,
 
 ### Sampling Frame (Spencer Conway)
 
-Our sampling frame will be the records we can access from Canva, Meta Business Suite, Instagram Insights, and OpenTable within the study period. This includes newsletter views and clicks, social media posts and their engagement metrics, and available reservation records.
+Our sampling frame will be the records we can access from Canva, Sprout Social, Instagram Insights, and OpenTable within the study period. This includes newsletter views and clicks, social media posts and their engagement metrics, and available reservation records.
 
 We still need to confirm the date range and what information RKR can share. Some older records or metrics may not be available. We will explain any gaps that could affect the analysis.
 
@@ -1191,7 +1157,7 @@ Our team will create data visualizations using RStudio or Positron after the sec
 
 The secondary data analysis will follow a structured and reproducible workflow to prepare, organize, and analyze the digital marketing, website performance, and reservation-related data available for The Restaurant at Kellogg Ranch (RKR). These procedures will support the group's analytics objectives while maintaining consistency in data preparation and recognizing the differences between reporting platforms.
 
-The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Meta Business Suite, Instagram Insights, or Sprout Social reports, OpenTable reservation records, and publicly available OpenTable guest-review data. For AO2, the review data cover June through October 2026 and include overall ratings and category ratings for food, service, ambiance, and value. Website performance information from the RKR Website Report in Looker Studio and other accessible analytics sources may also be included where relevant to AO4. Data access, reporting periods, platform definitions, and export availability will be documented before analysis.
+The secondary data sources identified for this project include Canva website insights for The Collins Concierge, Facebook and Instagram analytics from available Instagram Insights, or Sprout Social reports, OpenTable reservation records, and publicly available OpenTable guest-review data. For AO2, the review data cover June through October 2026 and include overall ratings and category ratings for food, service, ambiance, and value. Website performance information from the RKR Website Report in Looker Studio and other accessible analytics sources may also be included where relevant to AO4. Data access, reporting periods, platform definitions, and export availability will be documented before analysis.
 
 Data preparation and analysis will be conducted using the analytical tools adopted by the team, including R in Positron or RStudio where applicable. Available datasets will be imported and examined to identify variable names, data types, reporting dates, missing values, duplicate records, and potential inconsistencies. Original data files will be preserved to allow verification of the cleaning and processing procedures.
 
@@ -1207,11 +1173,9 @@ To support transparency and reproducibility, the team will document the software
 
 Overall, this workflow will provide a consistent approach to analyzing RKR's available secondary data and support evidence-based recommendations across the group's digital marketing and reservation-related objectives.
 
-
 ### Sample Characteristics (Carmen Jimenez)
 
-
-The secondary datasets will consist of available observations from RKR’s digital marketing platforms, website analytics reports, reservation system, and publicly available guest-review platforms. Identified sources include Canva website insights for The Collins Concierge, Facebook analytics from Meta Business Suite or available Sprout Social reports, Instagram Insights, OpenTable reservation records, publicly available OpenTable guest-review data from June through October 2026, and accessible website performance reports.
+The secondary datasets will consist of available observations from RKR’s digital marketing platforms, website analytics reports, reservation system, and publicly available guest-review platforms. Identified sources include Canva website insights for The Collins Concierge, Facebook analytics from available Sprout Social reports, Instagram Insights, OpenTable reservation records, publicly available OpenTable guest-review data from June through October 2026, and accessible website performance reports.
 
 The unit of analysis will vary according to the data source and the corresponding analytics objective. For The Collins Concierge, observations may represent individual newsletter versions or reporting periods. Facebook and Instagram datasets may contain individual posts and their associated engagement metrics. For AO2, OpenTable review data will be treated as platform-level review or rating observations or summaries, rather than individual Qualtrics respondents. OpenTable reservation records may represent individual reservations or aggregated reservation activity, depending on the level of information available to the team.
 
@@ -1255,14 +1219,13 @@ Summary tables will report the number of available observations, reporting perio
 
 Overall, describing these characteristics will help the research team understand the scope and limitations of the available secondary data. This information will support meaningful comparisons across digital marketing activities and contribute to evidence-based recommendations for improving RKR's marketing performance and reservation-related strategies.
 
-
 ### Measures (Carmen Jimenez)
 
 Secondary-data measures will be defined according to the analytics objectives established in Chapter 1 and the available digital marketing, website analytics, reservation-related, and guest-review data sources identified in Chapter 2. For AO2, OpenTable review measures will include the review period from June through October 2026, the number of available reviews, the overall guest rating, and category ratings for food, service, ambiance, and value. Each measure will retain its original platform definition, and calculated metrics will be documented to ensure consistent interpretation across reporting periods.
 
 Because the project includes descriptive comparisons and exploratory associations, variables will be classified as grouping, outcome, or contextual variables according to the requirements of each analytics objective. Independent, dependent, and control variables will be identified where appropriate. These classifications will not imply causal relationships.
 
-#### Independent Variables 
+#### Independent Variables
 
 Independent or grouping variables may include newsletter design version, Facebook content and messaging category, Instagram post format, website acquisition channel, and reporting period.
 
@@ -1272,7 +1235,7 @@ For AO3, Facebook posts will be classified according to content and messaging st
 
 For AO4, website acquisition channels, landing pages, and page categories may be used to organize descriptive comparisons of website performance. These grouping variables will not automatically be interpreted as causal predictors.
 
-#### Dependent Variables 
+#### Dependent Variables
 
 Dependent or outcome variables will reflect the performance indicators associated with each analytics objective. Their measurement and calculation will depend on the data available from the corresponding platforms.
 
@@ -1286,7 +1249,7 @@ For AO4, website performance indicators may include users, sessions, page views,
 
 Across the analytics objectives, social media engagement, website activity, reservation-link clicks, and completed reservations will be treated as distinct outcomes. Observed associations will not be interpreted as evidence that a specific marketing activity caused reservations.
 
-#### Control Variables 
+#### Control Variables
 
 Reporting period, content publication date, campaign timing, and relevant calendar conditions may be considered when interpreting marketing performance.
 
@@ -1297,7 +1260,6 @@ Control variables will be included in statistical analyses only when their relev
 For each measure, the final analysis will document its source, operational definition, reporting period, unit of analysis, and calculation method. Missing values, unavailable measures, and differences in platform reporting definitions will be documented rather than estimated without supporting evidence.
 
 Overall, clearly defined secondary-data measures will support consistent comparisons across the group's analytics objectives and contribute to evidence-based recommendations for improving RKR's digital marketing and reservation-related performance.
-
 
 ### Analytics Methods to Employ
 
@@ -1344,25 +1306,25 @@ Although secondary data may provide useful background information about RKR's ma
 
 AO2's primary variables include food quality, service quality, atmosphere/physical environment, overall satisfaction, intention to return, and likelihood to recommend, where applicable. Secondary contextual variables may include the review period, the number of available OpenTable reviews, the overall rating, and category ratings for food, service, ambiance, and value. These platform measures will be reported separately from the Qualtrics variables and will not be pooled with survey responses.
 
-#### AO3. Facebook Content and Messaging Strategies and Reservation Performance (Luis Ahumada)
+#### AO3. Facebook Content and Engagement Performance Analysis (Luis Ahumada)
 
 ##### Method Used
 
-AO3 will use descriptive analysis, comparative content analysis, trend analysis and exploratory correlation analysis where the available data supports it.
+AO3 will use descriptive analysis, comparative content analysis, and trend analysis to evaluate Facebook content and messaging performance where the available data supports it.
 
 The first thing that will be done is the 14 Facebook posts related to RKR will be grouped by content strategy and messaging strategy. This is where descriptive statistics will be used to summarize total engagements, engagement rate, reactions, comments, shares, post link clicks, and total post clicks. Comparative analysis will then be used to look at differences in performance across the content and messaging categories.
 
-Facebook performance will also be summarized by month and compared with OpenTable activity using the shared April through October 2026 reporting period. Trend analysis will be used to look at how Facebook activity and OpenTable activity change over time. Months with no available RKR-related Facebook posts will still be included so they can provide context when looking at restaurant activity.
+Facebook performance will also be summarized by month and compared with OpenTable activity using the shared April through October 2026 reporting period. A side-by-side trend analysis will be used to examine how Facebook performance and reservation activity change over time and identify observable patterns. Months with no available RKR-related Facebook posts will still be included to provide context when looking at restaurant activity.
 
-Exploratory correlation analysis may also be used to look at the direction and strength of the relationship between selected Facebook and OpenTable measures. Because the number of monthly observations is limited, any correlation results will be treated as exploratory and will not be used to claim that Facebook activity caused changes in reservations.
+Due to the limited number of historical Facebook posts and monthly observations, the comparison between Facebook performance and OpenTable activity will remain descriptive rather than relying on statistical correlation. The findings will help inform future Facebook content testing and marketing strategies designed to support reservation
 
 ##### Justification for the Method
 
-The reason these methods work for A03 is because the objective focuses on identifying associations between Facebook content, messaging, engagement, and OpenTable reservation activity.
+The reason these methods work for AO3 is because the objective focuses on evaluating Facebook content and messaging performance while examining OpenTable reservation activity to provide additional context for future Facebook marketing strategies.
 
 Using descriptive analysis will create a baseline of Facebook posts related to RKR during the study period, while comparative content analysis will show whether certain content or messaging strategies perform better than others. Previous restaurant social media research has compared Facebook post characteristics, message style and format for customer engagement, which supports this approach [@manningham2024]. Research has also shown that differnet types of engagement can have different types of relationships with restaurant behavior, supporting looking at more than one engagement metric [@halloran2021].
 
-Trend analysis will make it possible to compare Facebook performance with OpenTable activity across the same monthly reporting periods. Previous research has also compared social media engagement with business outcomes, which supports looking at Facebook performance alongside OpenTable activity [@yost2021]. The goal of this analysis is to identify patterns and associations that can help guide RKR's Facebook strategy rather than establish a direct causal relationship.
+Trend analysis will make it possible to compare Facebook performance with OpenTable activity across the same monthly reporting periods. Previous research has also compared social media engagement with business outcomes, which supports looking at Facebook performance alongside OpenTable activity [@yost2021]. The goal of this analysis is to identify observable patterns that can help guide RKR's Facebook content testing and marketing strategy without establishing a direct relationship between Facebook performance and reservation activity.
 
 ##### Variables
 
@@ -1450,7 +1412,6 @@ The comparisons will show associations rather than prove that format caused high
 | Content topic | Main subject of the post | Help explain differences between posts |
 | Paid promotion status | Organic, paid/boosted, or unknown | Separate posts with paid support where possible |
 
-
 ------------------------------------------------------------------------
 
 {{< pagebreak >}}
@@ -1477,6 +1438,7 @@ The comparisons will show associations rather than prove that format caused high
 - [Service Menu Customer Survey 2026](https://livecsupomona-my.sharepoint.com/:i:/g/personal/lewiswaddell_cpp_edu/IQBKzOb9HFdsS4ad6j6Xw9qfAcedJT7no03BPH77Hmi1lc0?e=wU0ta1)
 
 ## Survey Instrument
+
 https://cpp.pdx1.qualtrics.com/jfe1/preview/previewId/dded2006-cbb2-449b-9247-bba5f182acf2/SV_6fLHikspXVT4s3c?Q_CHL=preview&Q_SurveyVersionID=current
 
 ## Data
@@ -1500,4 +1462,3 @@ https://cpp.pdx1.qualtrics.com/jfe1/preview/previewId/dded2006-cbb2-449b-9247-bb
 ## IRB Approval
 
 ## Other Technical Details
-
