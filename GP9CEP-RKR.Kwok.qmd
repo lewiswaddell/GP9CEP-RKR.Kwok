@@ -52,7 +52,7 @@ The project is designed to achieve the following objectives:
 ### Customer Journey
 
 | RKR business goal | Journey stage | Analytics objectives |
-|---|---|---|
+|----|----|----|
 | Attract more guests | Awareness and interest | AO3 and AO5 examine which Facebook and Instagram content earns engagement. |
 | Support reservations | Consideration and booking | AO1 measures newsletter clicks to the website. AO4 tests whether visitors can find the menu and hours and reach the OpenTable reservation interface. |
 | Encourage repeat visits | Dining experience and return | AO2 examines which aspects of the dining experience relate to satisfaction and intention to return. |
@@ -61,11 +61,11 @@ The project is designed to achieve the following objectives:
 
 ### AO1. Newsletter Design and Reserve a Table Clicks (Leeann Lewis-Waddell) {#sec-ao1-title-ao1}
 
-- **PO1:** Increase reservations from The Collins Concierge's CCHM audience by turning newsletter readers into visitors of RKR's reservation page.
+-   **PO1:** Increase reservations from The Collins Concierge's CCHM audience by turning newsletter readers into visitors of RKR's reservation page.
 
-- **AO1:** Compare "Reserve a Table" click-through rates across RKR newsletter section designs in The Collins Concierge, testing button placement in Fall 2026 against a baseline of issues 23 to 36, and image versus video in Spring 2027.
+-   **AO1:** Compare "Reserve a Table" click-through rates across RKR newsletter section designs in The Collins Concierge, testing button placement in Fall 2026 against a baseline of issues 23 to 36, and image versus video in Spring 2027.
 
-  - **Data Source:** Canva website insights for The Collins Concierge, which report page views and "Reserve a Table" clicks for each issue. The button leads readers to the RKR website, where reservations are made through OpenTable.
+    -   **Data Source:** Canva website insights for The Collins Concierge, which report page views and "Reserve a Table" clicks for each issue. The button leads readers to the RKR website, where reservations are made through OpenTable.
 
 #### How to address AO1
 
@@ -77,11 +77,11 @@ The newsletter sits at the consideration stage of RKR's customer journey: reader
 
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
-- **PO2:** Identify what RKR guests value most and where improvements are needed to strengthen their overall dining experience.
+-   **PO2:** Identify what RKR guests value most and where improvements are needed to strengthen their overall dining experience.
 
-- **AO2:** Evaluate RKR guests' ratings of food quality, service quality, and atmosphere/physical environment, along with overall satisfaction, to identify strengths and areas for improvement in the dining experience. Responses from same-day and previous guests will be analyzed separately because the two groups answer different survey questions.
+-   **AO2:** Evaluate RKR guests' ratings of food quality, service quality, and atmosphere/physical environment, along with overall satisfaction, to identify strengths and areas for improvement in the dining experience. Responses from same-day and previous guests will be analyzed separately because the two groups answer different survey questions.
 
-  - **Data Source:** Primary data from the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. The survey is designed for consenting adults aged 18 or older who have dined at RKR either on the survey day or during a previous visit. Data collection will follow the applicable institutional review and authorization process.
+    -   **Data Source:** Primary data from the RKR Guest Experience & Satisfaction Survey developed in Qualtrics. The survey is designed for consenting adults aged 18 or older who have dined at RKR either on the survey day or during a previous visit. Data collection will follow the applicable institutional review and authorization process.
 
 #### How to address AO2
 
@@ -101,11 +101,11 @@ By combining quantitative ratings with qualitative guest feedback, AO2 will prov
 
 ### AO3. Facebook Content and Engagement Performance Analysis (Luis Ahumada)
 
-- **PO3:** Develop an evidence-based Facebook marketing strategy designed to support reservation growth at The Restaurant at Kellogg Ranch.
+-   **PO3:** Develop an evidence-based Facebook marketing strategy designed to support reservation growth at The Restaurant at Kellogg Ranch.
 
-- **AO3:** Analyze Facebook content themes, messaging strategies, and engagement performance through historical data analysis and content testing to inform the development and implementation of a Facebook marketing strategy.
+-   **AO3:** Analyze Facebook content themes, messaging strategies, and engagement performance through historical data analysis and content testing to inform the development and implementation of a Facebook marketing strategy.
 
-- **Data Source:** RKR-related Facebook performance data from Sprout Social, including post-level engagement metrics and clicks, along with client-provided OpenTable reservation and guest activity data provided by the RKR team.
+-   **Data Source:** RKR-related Facebook performance data from Sprout Social, including post-level engagement metrics and clicks, along with client-provided OpenTable reservation and guest activity data provided by the RKR team.
 
 #### How to address AO3
 
@@ -117,9 +117,9 @@ AO3 will help achieve PO3 by showing which types of Facebook content and messagi
 
 ### AO4. Website Content, Navigation, and Usability (Georgia Monjarrez)
 
-- **PO4:** Help prospective guests move from considering RKR to planning a visit by improving access to the menu, hours, and reservation interface.
-- **AO4:** Measure unassisted task-completion rates, median successful completion time, and five-point ease-of-use ratings for locating RKR’s menu, identifying operating hours, and reaching the reservation interface. Evaluate each task against a proposed 80% unassisted completion benchmark.
-  - **Data sources:** Moderated website tasks and post-task ratings from prospective guests. Access to RKR’s GA4 property is pending. Secondary sources and access requirements are documented in Chapter 3.
+-   **PO4:** Help prospective guests move from considering RKR to planning a visit by improving access to the menu, hours, and reservation interface.
+-   **AO4:** Measure unassisted task-completion rates, median successful completion time, and five-point ease-of-use ratings for locating RKR’s menu, identifying operating hours, and reaching the reservation interface. Evaluate each task against a proposed 80% unassisted completion benchmark.
+    -   **Data sources:** Moderated website tasks and post-task ratings from prospective guests. Access to RKR’s GA4 property is pending. Secondary sources and access requirements are documented in Chapter 3.
 
 #### How to address AO4
 
@@ -131,19 +131,19 @@ The website is where people who discover RKR through social media or click throu
 
 ### AO5. Instagram Content and Engagement Analysis (Spencer Conway)
 
-- **PO5:** Strengthen RKR’s Instagram strategy to improve audience engagement.
+-   **PO5:** Build interest in dining at RKR through Instagram and encourage potential guests to explore dining and reservation information.
 
-- **AO5:** Determine which Instagram content format produces the highest engagement rate for Restaurant at Kellogg Ranch.
+-   **AO5:** Compare engagement across RKR’s Instagram post formats and content topics to guide what RKR posts next.
 
-  - **Data Source:** RKR Instagram posts and Instagram Insights data, including likes, comments, shares, saves, and reach. New Instagram posts may also be tested in selected formats if enough data and time are available.
+    -   **Data Source:** RKR Instagram posts and Instagram Insights data, including likes, comments, shares, saves, and reach. New Instagram posts may also be tested in selected formats if enough data and time are available.
 
 #### How to address AO5
 
 The plan is to group RKR’s past Instagram posts by format, such as single-image posts, carousels, and Reels, and compare their engagement rates. Engagement rate will be calculated using likes, comments, shares, and saves divided by reach, where the data is available. This will create a baseline for how each format has performed. RKR can then test new content in selected formats and compare the results with the historical baseline.
 
-#### How AO5 will help achieve PO6
+#### How AO5 will help achieve PO5
 
-AO5 will help achieve PO6 by identifying which Instagram formats are associated with stronger audience engagement. These findings will give RKR evidence for which types of Instagram content they should prioritize moving forward and help create a more data-informed Instagram strategy.
+AO5 will help achieve PO5 by identifying which Instagram formats are associated with stronger audience engagement. These findings will give RKR evidence for which types of Instagram content they should prioritize moving forward and help create a more data-informed Instagram strategy.
 
 ## Significance of the Topic
 
@@ -396,7 +396,7 @@ Our analysis focuses on restaurants that could appeal to customers looking for a
 Pomona Valley Mining Company and Coco Palm were selected as nearby comparisons because both promote scenic dining.^1,2^ The Derby in Arcadia provides a regional comparison for upscale dining and special occasions.^3^ VITA Italian Bar & Grill offers another Pomona option and emphasizes Italian food, local ingredients, and its dining atmosphere.^4^
 
 | Restaurant | Main offering | Digital marketing features | What this means for RKR |
-|:-----------------|:-----------------|:------------------|:-----------------|
+|:---|:---|:---|:---|
 | **RKR — Pomona** | Student-run restaurant with seasonal food, campus-grown ingredients, and hillside views.^7^ | Website includes menus, visitor information, OpenTable reservations, and an Instagram link.^7^ | Student involvement and campus ingredients give RKR different topics to feature in its content. |
 | **Pomona Valley Mining Company — Pomona** | Hilltop dining, Sunday brunch, and private events.^1^ | Website promotes holiday meals and events, provides menu information, and links to OpenTable reservations.^1^ | Competes for scenic dining and celebrations. Its website connects promotions to a clear reservation option. |
 | **Coco Palm — Pomona** | Cuban dining with city views and space for special occasions.^2^ | Website provides menus, reservations, online ordering, and event information.^2^ | Offers another option for local customers looking for a meal with a view or a celebration venue. |
@@ -512,7 +512,7 @@ We could look for sponsorship disclosures, collaboration labels, or announcement
 #### Summary Table of Comparison
 
 | Restaurant | Main focus | Visible digital features | What RKR could learn |
-|:-----------------|:-----------------|:-----------------|:-----------------|
+|:---|:---|:---|:---|
 | **Pomona Valley Mining Company** | Scenic dining and events | Promotions, reservations, event inquiry form, and email signup.^1^ | Connect dining promotions to a clear reservation option. |
 | **Coco Palm** | Cuban food and dining experiences | Dining information, location-focused pages, and online ordering.^2^ | Make food and location information easy to find. |
 | **The Derby** | History and upscale dining | Restaurant history, reservations, and group-dining information.^3^ | Explain what makes the restaurant’s story interesting. |
@@ -543,7 +543,7 @@ This segment includes Cal Poly Pomona alumni and residents of Pomona and nearby 
 #### **Summary Table of Segments**
 
 | Characteristic | Segment A: Faculty and Staff | Segment B: Students | Segment C: Local Professionals | Segment D: Alumni and Local Community |
-|---------------|---------------|---------------|---------------|---------------|
+|----|----|----|----|----|
 | **Demographics** | Working adults employed on campus | Undergraduate and graduate students | Employees of Pomona-area companies | Alumni and residents of Pomona and nearby cities |
 | **Psychographics** | Busy, connected to the university, supportive of students | Social, active online, budget-aware | Professional, focused on impressions and reliability | Loyal to CPP or looking for a unique local experience |
 | **Benefits sought** | Convenience, quality lunch, meeting space | Social outing, special occasion meal, value | Professional setting, dependable service, easy booking | Scenic views, seasonal food, a memorable celebration |
@@ -565,7 +565,7 @@ Alumni and the local community are a large potential audience with clear reasons
 #### **Summary Table of Segment Evaluation**
 
 | Criterion | Segment A: Faculty and Staff | Segment B: Students | Segment C: Local Professionals | Segment D: Alumni and Local Community |
-|---------------|---------------|---------------|---------------|---------------|
+|----|----|----|----|----|
 | **Identifiability** | High | High | Medium | Medium |
 | **Actionability** | High | Medium | Medium | Medium |
 | **Substantiality** | Medium | Medium | Medium | High |
@@ -623,7 +623,7 @@ Another threat is that customers outside of Cal Poly Pomona are not limited to c
 The following SWOT matrix summarizes RKR's internal strengths and weaknesses and the external opportunities and threats affecting its ability to attract and retain guests. The strengths reflect restaurant characteristics described earlier in this report, while the remaining quadrants consolidate the preceding SWOT discussions. Items relating to coordination, tracking, and newsletter design remain team assessments requiring client confirmation or project testing.
 
 | **Strengths — Internal** | **Weaknesses — Internal** |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | **Distinctive dining experience:** Student-operated restaurant connected to Cal Poly Pomona's hospitality education program [@therest]. | **Distributed marketing responsibilities:** As discussed in Section 2.2.1, multiple people manage different channels, potentially making coordination and consistent messaging more difficult; client confirmation is still needed. |
 | **Seasonal, locally sourced food:** Campus-grown ingredients provide distinctive menu offerings and stories for marketing content [@therest]. | **Limited reservation attribution:** The team has not confirmed consistent tracking that connects marketing interactions to completed reservations. |
 | **Scenic setting:** Campus views and a distinctive atmosphere support business meals, celebrations, and group dining [@therest]. | **Restricted dining availability:** Posted weekday service limits access for guests seeking weekend dining [@therest]. |
@@ -672,8 +672,8 @@ Because the Concierge stops at the college, AO1 cannot show how the rest of camp
 
 Two research questions guide AO1:
 
-- **RQ1:** Does moving the "Reserve a Table" button to the upper left increase the section's click-through rate compared with issues 23 to 36?
-- **RQ2:** With the button in the upper left, does an image version or a video version produce a higher click-through rate?
+-   **RQ1:** Does moving the "Reserve a Table" button to the upper left increase the section's click-through rate compared with issues 23 to 36?
+-   **RQ2:** With the button in the upper left, does an image version or a video version produce a higher click-through rate?
 
 ### AO2. Customer Experience Ratings and Overall Satisfaction (Carmen Jimenez)
 
@@ -785,18 +785,18 @@ These studies guide the choice of measures. Testing the current RKR website with
 
 #### Need for Additional Analysis
 
-1. How often can prospective guests find the current lunch menu, identify posted lunch hours, and reach the OpenTable reservation interface without assistance? Which tasks meet the proposed 80% completion target?
-2. Which content or navigation barriers accompany failures, longer successful attempts, or lower ease ratings?
+1.  How often can prospective guests find the current lunch menu, identify posted lunch hours, and reach the OpenTable reservation interface without assistance? Which tasks meet the proposed 80% completion target?
+2.  Which content or navigation barriers accompany failures, longer successful attempts, or lower ease ratings?
 
 #### Assessment and Affirmation of Analytics Objectives
 
 The proposed study is descriptive. The evidence table in Chapter 3 will link each recurring barrier to an observed task, a recommended change, and a follow-up measure.
 
-### **AO5. Instagram Content and Engagement Analysis (Spencer Conway)**
+### AO5. Instagram Content and Engagement Analysis (Spencer Conway)
 
-**Analytics Objective:** This analytics objective will determine which Instagram content format produces the highest engagement rate for Restaurant at Kellogg Ranch. First, past posts will be grouped by format to establish a performance baseline. RKR will then test new content in selected formats and compare its performance with the baseline. Engagement rate will be calculated consistently using likes, comments, shares, and saves divided by reach, where Instagram Insights data are available. The findings will guide recommendations about which formats RKR should prioritize in future Instagram posts.
+Analytics Objective: This analytics objective will determine which Instagram content format produces the highest engagement rate for Restaurant at Kellogg Ranch. First, past posts will be grouped by format to establish a performance baseline. RKR will then test new content in selected formats and compare its performance with the baseline. Engagement rate will be calculated consistently using likes, comments, shares, and saves divided by reach, where Instagram Insights data are available. The findings will guide recommendations about which formats RKR should prioritize in future Instagram posts.
 
-#### **Existence of Well-established Models**
+#### Existence of Well-established Models
 
 There are a few theories and research approaches that can help support AO5. The main ideas that connect to this objective are customer engagement, the Stimulus-Organism-Response model, inspiration, and visual presentation on social media. These ideas help explain why different Instagram posts or formats may get different reactions from customers.
 
@@ -812,17 +812,17 @@ Chan, Chen, and Leung (2023) also found that visual presentation can affect how 
 
 Overall, the research supports the idea that the way restaurant social media content is presented can affect customer engagement. However, the existing research does not tell us exactly which Instagram format will work best for RKR. This is why analyzing RKR's own Instagram data is still needed.
 
-#### **Adequateness of Gathered Information**
+#### Adequateness of Gathered Information
 
 The information gathered so far is enough to support the direction of AO5. The research shows that restaurant social media content, visual presentation, and content type can affect engagement. Some of the studies also focus directly on Instagram or restaurant social media, which makes them useful for this project. However, the research cannot tell us which format works best specifically for RKR. Different restaurants have different audiences and different types of content, so RKR's own Instagram data still needs to be analyzed.
 
-#### **Need for Additional Analysis**
+#### Need for Additional Analysis
 
 Additional analysis is needed to compare RKR's actual Instagram performance. I plan to group past posts into formats such as single-image posts, carousels, and Reels or videos. I will then collect available engagement metrics such as likes, comments, shares, saves, and reach. Engagement rate will be calculated using the same method across posts so the formats can be compared more fairly.
 
 After creating a baseline from past posts, RKR can also test new content in selected formats and compare the results with the historical performance. This should help show whether certain Instagram formats consistently perform better for RKR.
 
-#### **Assessment and Affirmation of Analytics Objectives**
+#### Assessment and Affirmation of Analytics Objectives
 
 Based on the research, AO5 should remain the same. The research supports the idea that different social media formats and visual characteristics can affect customer engagement, but there is still a need to test this using RKR's own Instagram data.
 
@@ -927,7 +927,7 @@ The survey helps explain the click results from the secondary data by showing ho
 ##### Variables
 
 | Variable | Measurement or coding | Role in AO1 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Newsletter exposure | Screening response indicating whether the respondent has seen RKR's section of The Collins Concierge (Yes, No, Not sure, Does not read) | Determine which newsletter questions each respondent answers |
 | Visual appeal | One five-point agreement item on whether the section is visually appealing | Design rating compared between clickers and non-clickers |
 | Appetizing visuals | One five-point agreement item on whether the photos or visuals make the food look appetizing | Design rating compared between clickers and non-clickers |
@@ -1001,7 +1001,7 @@ The study may be affected by convenience sampling, nonresponse bias, and recall 
 ##### Variables
 
 | Variable | Measurement or coding | Role in AO2 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | RKR visit group (Q4) | Same-day guest, previous guest, or never visited | Eligibility screening and grouping variable |
 | Food quality (Q8) | Five five-point agreement items: taste, freshness, visual appeal, temperature, and portion size | Primary experience dimension for same-day guests |
 | Food-item quality (Q22) | Three-level quality ratings for beverages, appetizers, entrées, and desserts; N/A for items not ordered | Supplementary food-quality indicators |
@@ -1050,7 +1050,7 @@ The objective is diagnostic and descriptive, so a predictive or causal model is 
 ##### Variables
 
 | Variable | Coding or definition | Role in AO4 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Study code and task | Nonidentifying participant code; menu, hours, or reservation task | Link repeated task records and identify the task |
 | Unassisted completion | 1 = correct completion without help; 0 = valid unsuccessful attempt | Binary performance outcome |
 | Elapsed time | Seconds from task start to stopping event; reason recorded separately | Efficiency outcome; successful attempts summarized separately |
@@ -1064,7 +1064,7 @@ The objective is diagnostic and descriptive, so a predictive or causal model is 
 
 ##### Method Used
 
-AO5 will use descriptive analysis to summarize the Instagram-related answers from the Group 9 Qualtrics survey. We will look at whether respondents have seen RKR’s Instagram content, which content and formats they prefer, and how likely they say they are to interact with a post or click a reservation link.
+AO5 will use descriptive analysis to compare engagement across RKR’s Instagram post formats and content topics. The April 1–October 1, 2026 baseline includes 19 posts with usable engagement rates: 15 carousels and four single photos. Each record represents one post. We will code each post by its main topic, such as food, chefs, students, or atmosphere.
 
 Counts and percentages will be used to summarize each question. Since respondents can select up to two content preferences, each option will be counted separately. Percentages will use the number of people who answered that question, so they may add up to more than 100%. The likelihood questions will be summarized using their five ordered response categories.
 
@@ -1079,7 +1079,7 @@ Survey preferences and intentions do not show actual Instagram behavior. Someone
 ##### Variables
 
 | Variable | Definition or coding | Role in AO5 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Instagram exposure | Survey response about seeing RKR’s Instagram content | Describe prior exposure |
 | Content preference | Up to two selected content categories; each recorded separately | Identify content respondents prefer |
 | Format preference | Single-choice format preference | Identify preferred Instagram formats |
@@ -1259,7 +1259,7 @@ Changing one element at a time while the rest of the section stays the same make
 ##### Variables
 
 | Variable | Measurement or coding | Role in AO1 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Design condition | Each issue coded by design (Fall 2026: baseline issues 23 to 36 vs. upper-left button from issue 37; Spring 2027: image vs. video) | Independent variable defining the comparison groups |
 | Issue number and date | Issue number and publication date of each weekly issue of The Collins Concierge | Links click data to the correct design condition and week |
 | Page views | Count of views reported by Canva for each issue | Denominator for calculating click-through rate |
@@ -1312,7 +1312,7 @@ Trend analysis will make it possible to compare Facebook performance with OpenTa
 ##### Variables
 
 | Variable | Definition or coding | Role in AO3 |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Content Strategy | Main subject of each RKR-related Facebook post. | Compare performances across content types. |
 | Facebook Messaging strategy | How each RKR-related Facebook post is presented to the audience | Compare performance across messaging approaches. |
 | Facebook engagement rate | Engagement rate for each RKR-related Facebook post | Compare performance across posts and categories |
@@ -1327,7 +1327,7 @@ Trend analysis will make it possible to compare Facebook performance with OpenTa
 ##### Secondary Data and Access
 
 | Source | Status and use |
-|---|---|
+|----|----|
 | RKR GA4 property | Access is pending. If approved, verify the property, dates, page paths, device coverage, and event definitions. Summarize landing pages and visits to relevant pages. Report reservation-link activity only if the relevant event is available and verified. |
 | [RKR Website Report in Looker Studio](https://datastudio.google.com/u/0/reporting/7ab41ba0-f490-42c5-a3c8-fdce7ea982ed/page/aDu6F) | Use available traffic and search summaries as context. Confirm filters, metric definitions, and export coverage. Direct GA4 access remains pending even when dashboard summaries are available. |
 | CPP Cascade CMS | If access is approved, request page inventory, published URLs, and redirect or update information for the menu, hours, and reservation entry point. Use this for a content and link audit. Confirm separately whether any analytics are available. |
@@ -1352,13 +1352,13 @@ Engagement rate = (likes + comments + shares + saves) ÷ reach × 100.
 
 Posts missing any required metric or with zero reach will not receive an engagement-rate value. Missing information will not be entered as zero, and the number of excluded posts will be reported.
 
-For each format, we will report the number of usable posts and the mean and median engagement rates. A table and bar chart will help compare the formats. We will also record the extraction date and consider post age, since older posts have had more time to collect engagement. Paid or boosted posts will be compared separately from organic posts when that information is available.
+We will report the number of usable posts and the median engagement rate by format and by topic. The baseline dot plot shows a median rate of 7.14% for carousels and 5.85% for single photos. We will record the date the metrics were collected, consider how long each post had to collect engagement, and summarize boosted posts separately when we can identify them.
 
-If enough time and access are available, new posts in selected formats may also be tested. Their results will be compared with the historical baseline using a consistent measurement window for the new posts.
+In the next posting cycle, we will compare carousels, single photos, and Reels on similar topics and collect metrics after the same amount of time for each post. Where available, we will also review profile visits and link clicks as signs of interest in planning a visit. If those metrics are only available for the account as a whole, we will report them for the period covered.
 
 ##### Justification for the Method
 
-Comparing post formats directly addresses AO5 because the objective is to identify which format has the highest observed engagement rate. Using reach as the denominator helps account for differences in how many accounts saw each post.
+Comparing formats and topics helps RKR decide what to post next. Engagement rate by reach accounts for differences in how many accounts saw each post. Because the baseline has only four single photos and the formats may cover different topics, we will use the observed difference to guide the next test.
 
 Research on Instagram food marketing and social media content supports comparing post characteristics and customer engagement [@philp2022; @kulikovskaja2023]. However, RKR’s own data is still needed to see which formats perform best for its audience.
 
@@ -1367,15 +1367,16 @@ The comparisons will show associations rather than prove that format caused high
 ##### Variables
 
 | Variable | Definition or coding | Role in AO5 |
-|------------------------|------------------------|------------------------|
-| Post ID or link | Unique identifier for each post | Identify posts and remove duplicates |
-| Post format | Single-image post, carousel, or Reel | Main comparison variable |
-| Likes, comments, shares, and saves | Recorded counts for each post | Calculate total engagement |
-| Reach | Number of unique accounts reached | Denominator for engagement rate |
-| Engagement rate | Total engagement divided by reach, multiplied by 100 | Main performance measure |
-| Posting and extraction dates | Publication date and date metrics were collected | Describe timing and post age |
-| Content topic | Main subject of the post | Help explain differences between posts |
-| Paid promotion status | Organic, paid/boosted, or unknown | Separate posts with paid support where possible |
+|----|----|----|
+| Post ID or link | Unique identifier for each Instagram post | Identify posts and remove duplicates |
+| Post format | Single photo, carousel, or Reel. The baseline includes single photos and carousels. | Compare engagement by format |
+| Content topic | Main subject of the post, such as food, chefs, students, or atmosphere | Compare engagement by topic |
+| Likes, comments, shares, and saves | Recorded counts for each post | Calculate total interactions |
+| Reach | Number of unique accounts reached by each post | Denominator for engagement rate |
+| Engagement rate | (Likes + comments + shares + saves) ÷ reach × 100 | Primary measure for comparing posts |
+| Posting and extraction dates | Date the post was published and date its metrics were collected | Track how long each post had to collect engagement |
+| Paid promotion status | Organic, paid or boosted, or unknown | Summarize boosted posts separately when identifiable |
+| Profile visits and link clicks | Counts at the post level or for the account during the reporting period, depending on availability | Secondary indicators of interest in planning a visit |
 
 ------------------------------------------------------------------------
 
@@ -1394,13 +1395,13 @@ The comparisons will show associations rather than prove that format caused high
 
 # APPENDIX
 
-- [GitHub Repo](https://github.com/lewiswaddell/GP9CEP-RKR.Kwok.git)
+-   [GitHub Repo](https://github.com/lewiswaddell/GP9CEP-RKR.Kwok.git)
 
-- [Github Pages](https://lewiswaddell.github.io/GP9CEP-RKR.Kwok/)
+-   [Github Pages](https://lewiswaddell.github.io/GP9CEP-RKR.Kwok/)
 
-- [Paid Ad Spend Budget Proposal](https://livecsupomona-my.sharepoint.com/:b:/g/personal/lewiswaddell_cpp_edu/IQDODwApXg1bSKvRO_AWO0ZPAR5GhiuBT3LAPZjwn_Gyh3I?e=8tqNPA)
+-   [Paid Ad Spend Budget Proposal](https://livecsupomona-my.sharepoint.com/:b:/g/personal/lewiswaddell_cpp_edu/IQDODwApXg1bSKvRO_AWO0ZPAR5GhiuBT3LAPZjwn_Gyh3I?e=8tqNPA)
 
-- [Service Menu Customer Survey 2026](https://livecsupomona-my.sharepoint.com/:i:/g/personal/lewiswaddell_cpp_edu/IQBKzOb9HFdsS4ad6j6Xw9qfAcedJT7no03BPH77Hmi1lc0?e=wU0ta1)
+-   [Service Menu Customer Survey 2026](https://livecsupomona-my.sharepoint.com/:i:/g/personal/lewiswaddell_cpp_edu/IQBKzOb9HFdsS4ad6j6Xw9qfAcedJT7no03BPH77Hmi1lc0?e=wU0ta1)
 
 ## Survey Instrument
 
@@ -1410,13 +1411,13 @@ https://cpp.pdx1.qualtrics.com/jfe1/preview/previewId/dded2006-cbb2-449b-9247-bb
 
 ### Link to Data
 
-- [Collins Concierge Issue #37 (revised format #1)](https://cppcollins.my.canva.site/the-collins-concierge-37)
+-   [Collins Concierge Issue #37 (revised format #1)](https://cppcollins.my.canva.site/the-collins-concierge-37)
 
-- [Collins Concierge Weekly Engagement Analytics (12 issues)](https://livecsupomona.sharepoint.com/sites/brand1/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fbrand1%2FShared%20Documents%2FCollins%20%26%20StratComm%20Shared%2FThe%20Collins%20Concierge%2FConcierge%20Analytics&p=true&ct=1795062566363&or=OWA%2DNT%2DMail&cid=56db80fc%2D7a29%2Db0ed%2Dd1dd%2Dd9755f26c3a7&ga=1)
+-   [Collins Concierge Weekly Engagement Analytics (12 issues)](https://livecsupomona.sharepoint.com/sites/brand1/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fbrand1%2FShared%20Documents%2FCollins%20%26%20StratComm%20Shared%2FThe%20Collins%20Concierge%2FConcierge%20Analytics&p=true&ct=1795062566363&or=OWA%2DNT%2DMail&cid=56db80fc%2D7a29%2Db0ed%2Dd1dd%2Dd9755f26c3a7&ga=1)
 
-- [OpenTable Reservation Data](https://claude.ai/artifact/JR3irPtV8GNiutgF7pHP92#reviews)
+-   [OpenTable Reservation Data](https://claude.ai/artifact/JR3irPtV8GNiutgF7pHP92#reviews)
 
-- [RKR Social Media Performance Data (6 months)](https://livecsupomona-my.sharepoint.com/:f:/g/personal/lewiswaddell_cpp_edu/IgAmMEA52W17QIrIfZaHxl6VAf9iTSbk8gMlkRdILr0RkV4?e=c1BWXG)
+-   [RKR Social Media Performance Data (6 months)](https://livecsupomona-my.sharepoint.com/:f:/g/personal/lewiswaddell_cpp_edu/IgAmMEA52W17QIrIfZaHxl6VAf9iTSbk8gMlkRdILr0RkV4?e=c1BWXG)
 
 ### Data Dictionary
 
